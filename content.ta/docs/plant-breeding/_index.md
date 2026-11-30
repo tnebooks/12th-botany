@@ -1,6 +1,8 @@
 ---
 title: "பயிர் பெருக்கம்"
 weight: 9
+tags:
+    - mid-term-2
 categories:
   - science
   - botany

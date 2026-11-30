@@ -1,6 +1,8 @@
 ---
 title: "சூழல்மண்டலம்"
 weight: 7
+tags:
+    - mid-term-2
 categories:
   - science
   - botany

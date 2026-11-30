@@ -1,6 +1,9 @@
 ---
 title: "Classical Genetics"
 weight: 2
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - science
   - botany

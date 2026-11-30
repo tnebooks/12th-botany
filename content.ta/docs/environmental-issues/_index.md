@@ -1,6 +1,8 @@
 ---
 title: "சுற்றுச்சூழல் பிரச்சினைகள்"
 weight: 8
+tags:
+    - mid-term-2
 categories:
   - science
   - botany

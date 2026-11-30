@@ -1,6 +1,8 @@
 ---
 title: "Principles of Ecology"
 weight: 6
+tags:
+    - quarterly
 categories:
   - science
   - botany

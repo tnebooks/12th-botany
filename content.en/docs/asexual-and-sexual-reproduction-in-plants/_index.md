@@ -1,6 +1,9 @@
 ---
 title: "Asexual and Sexual Reproduction in Plants"
 weight: 1
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - science
   - botany

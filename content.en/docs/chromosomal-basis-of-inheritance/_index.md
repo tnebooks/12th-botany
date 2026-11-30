@@ -1,6 +1,8 @@
 ---
 title: "Chromosomal Basis of Inheritance"
 weight: 3
+tags:
+    - quarterly
 categories:
   - science
   - botany

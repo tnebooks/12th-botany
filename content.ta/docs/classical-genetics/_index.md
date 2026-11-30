@@ -1,6 +1,9 @@
 ---
 title: "பாரம்பரிய மரபியல்"
 weight: 2
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - science
   - botany

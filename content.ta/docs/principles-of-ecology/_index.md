@@ -1,6 +1,8 @@
 ---
 title: "சூழ்நிலையியல் கோட்பாடுகள்"
 weight: 6
+tags:
+    - quarterly
 categories:
   - science
   - botany
