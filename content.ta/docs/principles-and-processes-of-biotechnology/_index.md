@@ -1,6 +1,8 @@
 ---
 title: "உயிரிதொழில்நுட்பவியல் நெறிமுறைகளும் செயல்முறைகளும்"
 weight: 4
+tags:
+    - quarterly
 categories:
   - science
   - botany

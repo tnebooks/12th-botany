@@ -1,6 +1,8 @@
 ---
 title: "Environmental Issues"
 weight: 8
+tags:
+    - mid-term-2
 categories:
   - science
   - botany

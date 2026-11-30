@@ -1,6 +1,8 @@
 ---
 title: "Plant Tissue Culture"
 weight: 5
+tags:
+    - quarterly
 categories:
   - science
   - botany

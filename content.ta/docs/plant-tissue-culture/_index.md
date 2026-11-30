@@ -1,6 +1,8 @@
 ---
 title: "தாவர திசு வளர்ப்பு"
 weight: 5
+tags:
+    - quarterly
 categories:
   - science
   - botany

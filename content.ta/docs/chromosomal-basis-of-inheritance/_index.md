@@ -1,6 +1,8 @@
 ---
 title: "குரோமோசோம் அடிப்படையிலான பாரம்பரியம்"
 weight: 3
+tags:
+    - quarterly
 categories:
   - science
   - botany

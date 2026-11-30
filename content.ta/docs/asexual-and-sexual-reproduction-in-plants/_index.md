@@ -1,6 +1,9 @@
 ---
 title: "தாவரங்களில் பாலிலா இனப்பெருக்கம் மற்றும் பாலினப்பெருக்கம்"
 weight: 1
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - science
   - botany

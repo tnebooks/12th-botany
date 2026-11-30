@@ -1,6 +1,8 @@
 ---
 title: "Ecosystem"
 weight: 7
+tags:
+    - mid-term-2
 categories:
   - science
   - botany

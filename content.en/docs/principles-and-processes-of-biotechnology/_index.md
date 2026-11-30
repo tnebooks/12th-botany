@@ -1,6 +1,8 @@
 ---
 title: "Principles and Processes of Biotechnology"
 weight: 4
+tags:
+    - quarterly
 categories:
   - science
   - botany
