@@ -4,9 +4,40 @@ weight: 3
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "தமிழ்நாடு 12ஆம் வகுப்பு தாவரவியல் பாடநூல் பாடம் 3."
+  - chromosomal-basis-of-inheritance
+summary: "பாரம்பரியத்திற்கான குரோமோசோம் கோட்பாடு, பிணைப்பு மற்றும் குறுக்கேற்றம், மரபணு வரைபடம், பல்கூட்டு அல்லீல்கள் மற்றும் நிக்கோட்டியானாவில் தன்மலட்டுத்தன்மை, மரபணு மற்றும் குரோமோசோம் சடுதிமாற்றங்கள், யூகேரியோடிக் DNA இரட்டிப்பாதல், படியெடுத்தல், RNA பிளவுபடல் மற்றும் திருத்தம், மொழிபெயர்த்தல் மற்றும் தாண்டும் மரபணுக்கள் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: eoiPthqtfsg
+    - youtube: izTy2NyvZF4
+    - youtube: aTwL6j1bmkY
+    - youtube: DlHoj0-6x30
+  links:
+    - "[ஸ்நர்ஃபிள் மியாசிஸ் & மரபியல் (குறுக்கேற்றம் மற்றும் பிணைப்பு) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[DNA இரட்டிப்பாதல் ஊடாடும் உருவகப்படுத்துதல் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/replicationinteractivepage.html)"
+    - "[புரத உற்பத்தி போட்டி விளையாட்டு - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/protsynthracehtml5page.html)"
+    - "[மரபணு படியெடுத்தல் மற்றும் மொழிபெயர்த்தல் - Learn.Genetics](https://learn.genetics.utah.edu/content/basics/txtl/)"
+    - "[படியெடுத்தல் மாதிரியாக்க உருவகப்படுத்துதல் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:2c351f10:lx_simulation:1)"
+    - "[மொழிபெயர்த்தல் மாதிரியாக்க உருவகப்படுத்துதல் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:38263465:lx_simulation:1)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 13: Modern Understandings of Inheritance"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/13-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 15: Genes and Proteins"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/15-introduction"
 ---
 
 # பாடம் 3: குரோமோசோம் அடிப்படையிலான பாரம்பரியம்

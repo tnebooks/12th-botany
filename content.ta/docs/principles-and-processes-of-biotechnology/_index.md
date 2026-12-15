@@ -4,9 +4,39 @@ weight: 4
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 4 content from the Tamil Nadu Class 12 Botany textbook."
+  - principles-and-processes-of-biotechnology
+summary: "நொதித்தல் மற்றும் தனிச்செல் புரதம் போன்ற பாரம்பரிய உயிரிதொழில்நுட்ப முறைகள், மறுகூட்டிணைவு DNA தொழில்நுட்பம், மரபணுப் பொறியியல் கருவிகள் (தடைகட்டு நொதிகள், DNA லைகேஸ், தாங்கிக்கடத்திகள்), மரபணு மாற்ற முறைகள், மறுகூட்டிணைவுத் தேர்வு, பிளாட்டிங் நுட்பங்கள், CRISPR-Cas9, RNAi மற்றும் மரபணு மாற்றப்பட்ட பயிர்கள் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: cBPJJHckoQo
+    - youtube: ihwGx1S6kig
+    - youtube: 37s7W7XFiis
+    - youtube: h5b2lRQ1lL8
+  links:
+    - "[தடைகட்டு நொதி செரிமான உருவகப்படுத்துதல் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:1fb8b9d5:lx_simulation:1)"
+    - "[ஜெல் மின்னாற்பகுப்பு மூலம் மறுகூட்டிணைவு பிளாஸ்மிட் சரிபார்ப்பு - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:b740f160:lx_simulation:1)"
+    - "[ஜெல் மின்னாற்பகுப்பு மெய்நிகர் ஆய்வகம் - Learn.Genetics](https://learn.genetics.utah.edu/content/labs/gel/)"
+    - "[அகரோஸ் ஜெல் மின்னாற்பகுப்பு மெய்நிகர் ஆய்வகம் - Amrita Virtual Labs](https://vlab.amrita.edu/?sub=3&brch=77&sim=1375&cnt=2)"
+    - "[மரபணுப் பொறியியல் ஊடாடும் பயிற்சி - ABPI Schools](https://www.abpischools.org.uk/topics/genetic-engineering/genetic-engineering/)"
+    - "[நொதிகள் மெய்நிகர் ஆய்வகம் மற்றும் விளையாட்டு - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/enzymatichtml5page.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 17: Biotechnology and Genomics"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/17-introduction"
+    - b2:
+        title: "Microbiology — Chapter 12: Modern Applications of Microbial Genetics"
+        authors:
+          - "Nina Parker"
+          - "Mark Schneegurt"
+          - "Anh-Hue Thi Tu"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/microbiology/pages/12-1-microbes-and-the-tools-of-genetic-engineering"
 ---
 
 # பாடம் 4: உயிரிதொழில்நுட்பவியல் நெறிமுறைகளும் செயல்முறைகளும்

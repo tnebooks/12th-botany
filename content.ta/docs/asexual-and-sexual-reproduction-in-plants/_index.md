@@ -5,9 +5,36 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - science
-  - botany
-summary: "தமிழ்நாடு 12ஆம் வகுப்பு தாவரவியல் பாடநூல் பாடம் 1."
+  - asexual-and-sexual-reproduction-in-plants
+summary: "தாவரங்களில் பாலிலா இனப்பெருக்கம் மற்றும் தழைவழிப் பெருக்க முறைகள், மலரின் அமைப்பு, நுண்வித்துருவாக்கம், பெருவித்துருவாக்கம், மகரந்தச்சேர்க்கை, இரட்டைக் கருவுறுதல், கருவூண் மற்றும் கரு வளர்ச்சி, விதையின் அமைப்பு, கருவுறா இனப்பெருக்கம், பல்கருநிலை மற்றும் கருவுறாக்கனி உருவாக்கம் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: 7FYKxWhCX1Q
+    - youtube: DG8Pr0UaIEg
+    - youtube: 9wUjotFibcY
+    - youtube: o7Bjbz9TYm0
+  links:
+    - "[தாவர பாகங்கள் மற்றும் அமைப்பு மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/activities/parts-of-a-plant/lb:LabXchange:ba50239a:lx_simulation:1)"
+    - "[தாவர இனப்பெருக்க உத்திகள் விளையாட்டு - Legends of Learning](https://www.free-learning-games.com/en/game/1329)"
+    - "[விதைப் பரவுதல் மற்றும் முளைத்தல் ஆய்வு - Concord Consortium](https://staff.concord.org/~btinker/GL/web/seeds/english/intro_seeds_s.htm)"
+    - "[பழம் பழுத்தல் மற்றும் எத்திலீன் உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/post/one-bad-apple-and-ethylene)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 32: Plant Reproduction"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/32-introduction"
+    - b2:
+        title: "Botany in Hawaiʻi — Section 5.2: Plant Reproduction: Pollination and Fertilization"
+        authors:
+          - "Daniela Dutra Elliott"
+          - "Paula Mejia Velasquez"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_in_Hawaii_(Daniela_Dutra_Elliott_and_Paula_Mejia_Velasquez)/05%3A_Flowers_fruits_and_seeds/5.02%3A_Plant_reproduction-_pollination_and_fertilization"
 ---
 
 # பாடம் 1: தாவரங்களில் பாலிலா இனப்பெருக்கம் மற்றும் பாலினப்பெருக்கம்

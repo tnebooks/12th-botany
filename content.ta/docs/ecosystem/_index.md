@@ -4,9 +4,36 @@ weight: 7
 tags:
     - mid-term-2
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 7 content from the Tamil Nadu Class 12 Botany textbook."
+  - ecosystem
+summary: "சூழல்மண்டலத்தின் அமைப்பு மற்றும் உயிர், உயிரற்ற கூறுகள், PAR மற்றும் உற்பத்தித்திறன், ஊட்டமட்டங்கள், ஆற்றல் ஓட்டம், உணவுச்சங்கிலி மற்றும் உணவு வலை, சூழியல் பிரமிட்கள், சிதைத்தல், கார்பன் மற்றும் பாஸ்பரஸ் உயிரி புவி வேதிச்சுழற்சிகள், சூழல்மண்டல சேவைகள் மற்றும் தாவர வழிமுறை வளர்ச்சி ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: JypS6lI_ptM
+    - youtube: ytmvItVn3Js
+    - youtube: TmHwFJGB10Q
+    - youtube: mqkHyonzKc0
+  links:
+    - "[வழிமுறை வளர்ச்சி ஊடாடும் உருவகப்படுத்துதல் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/succession_interactive.html)"
+    - "[கார்பன் குவெஸ்ட்: கார்பன் சுழற்சி விளையாட்டு - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/carbonquest-page.html)"
+    - "[தாவரம் மற்றும் நத்தை சூழல்மண்டலம் மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:8b24504e:lx_simulation:1)"
+    - "[மக்கள் தொகை இயக்கவியல் மற்றும் உணவுச்சங்கிலி உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/population-dynamics)"
+    - "[மக்கள் தொகை சூழலியல் மெய்நிகர் ஆய்வகம் I - Virtual Labs](https://pev-au.vlabs.ac.in/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 46: Ecosystems"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/46-introduction"
+    - b2:
+        title: "General Ecology — Chapter 18: Ecological Succession"
+        authors:
+          - "Tara Jo Holmberg"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Courses/CT_State_Northwestern/General_Ecology_Ecology/Chapter_18%3A_Ecological_Succession"
 ---
 
 # பாடம் 7: சூழல்மண்டலம்

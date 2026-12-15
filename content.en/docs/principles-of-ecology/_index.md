@@ -4,9 +4,36 @@ weight: 6
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 6 content from the Tamil Nadu Class 12 Botany textbook."
+  - principles-of-ecology
+summary: "Covers ecological hierarchy, habitat and niche, climatic, edaphic, topographic and biotic factors, morphological and anatomical adaptations of hydrophytes, xerophytes, mesophytes, epiphytes and halophytes, and fruit and seed dispersal mechanisms."
+references:
+  videos:
+    - youtube: rwCqIYc6FLc
+    - youtube: tiaFqgbq1hM
+    - youtube: b8avl_V8Jbo
+    - youtube: 8ewLNzC0NVA
+  links:
+    - "[Sunflower Growth Lab (Abiotic Factors & Plant Stress) - Virtual Science Teachers](https://virtualscienceteachers.org/plant-growth-simulation/)"
+    - "[Osmosis Data Analysis & Water Balance Virtual Lab - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:dfed84f4:lx_simulation:1)"
+    - "[Natural Selection & Adaptation Simulation - PhET](https://phet.colorado.edu/en/simulations/natural-selection)"
+    - "[Competition & Niche Exclusion Simulation - Biology Simulations](https://www.biologysimulations.com/ecology)"
+    - "[Seed Dispersal & Growth Investigation - Concord Consortium](https://staff.concord.org/~btinker/GL/web/seeds/english/intro_seeds_s.htm)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 44: Ecology and the Biosphere"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/44-introduction"
+    - b2:
+        title: "A Photographic Atlas for Botany — Section 13.3.1: Adaptations to Water Availability"
+        authors:
+          - "Maria Morrow"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/A_Photographic_Atlas_for_Botany_(Morrow)/13%3A_Leaves/13.03%3A_Eudicot_Leaves/13.3.01%3A_Adaptations_to_Water_Availability"
 ---
 
 # Chapter 6: Principles of Ecology

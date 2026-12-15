@@ -2,9 +2,37 @@
 title: "பொருளாதாரப் பயனுள்ள தாவரங்களும் தொழில்முனைவுத் தாவரவியலும்"
 weight: 10
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 10 content from the Tamil Nadu Class 12 Botany textbook."
+  - economically-useful-plants-and-entrepreneurial-botany
+summary: "பொருளாதாரப் பயனுள்ள உணவுத் தாவரங்கள் (தானியங்கள், சிறுதானியங்கள், பருப்புகள், காய்கறிகள், பழங்கள், எண்ணெய் வித்துக்கள், பானங்கள்), நறுமணப்பொருட்கள், நார்கள், மரக்கட்டை, மரப்பால், சாயங்கள், அழகுசாதனங்கள், பாரம்பரிய மருத்துவ முறைகள் (சித்தா, ஆயுர்வேதம்) மற்றும் மூலிகைத் தாவரங்கள், மற்றும் தொழில்முனைவுத் தாவரவியல் (காளான் வளர்ப்பு, தனிச்செல் புரதம், கடற்பாசி திரவ உரம், இயற்கை வேளாண்மை, டெர்ரேரியம்) ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: Ei87QbCJqfo
+    - youtube: ta7xYdCe__I
+    - youtube: _WYKSVObTFU
+    - youtube: bvIr1RNMO1M
+  links:
+    - "[ஒளிச்சேர்க்கை ஊடாடும் உருவகப்படுத்துதல் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/PhotoRespgames/photointeractivehtml5page.html)"
+    - "[ஒளிச்சேர்க்கை மற்றும் சுவாசம் விளையாட்டு - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/PhotoRespgames/photoresphtml5page.html)"
+    - "[சூரியகாந்தி வளர்ச்சி ஆய்வகம் (மண் ஊட்டச்சத்து மற்றும் சாகுபடி) - Virtual Science Teachers](https://virtualscienceteachers.org/plant-growth-simulation/)"
+    - "[நைட்ரஜன் சுழற்சி மற்றும் மண் வளம் ஊடாடும் பயிற்சி - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/ecology.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 30: Seed Plants"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/30-introduction"
+    - b2:
+        title: "Botany — Section 2.3.1: Introduction to Fungi & Mushrooms"
+        authors:
+          - "Melissa Ha"
+          - "Maria Morrow"
+          - "Kammy Algiers"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/02%3A_Biodiversity_(Organismal_Groups)/2.03%3A_Fungi/2.3.01%3A_Introduction_to_Fungi"
 ---
 
 # பாடம் 10: பொருளாதாரப் பயனுள்ள தாவரங்களும் தொழில்முனைவுத் தாவரவியலும்

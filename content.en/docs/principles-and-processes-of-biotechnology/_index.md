@@ -4,9 +4,39 @@ weight: 4
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 4 content from the Tamil Nadu Class 12 Botany textbook."
+  - principles-and-processes-of-biotechnology
+summary: "Covers traditional fermentation and single-cell protein, recombinant DNA technology, molecular tools (restriction enzymes, DNA ligase, vectors), direct and Agrobacterium-mediated gene transfer, recombinant screening, blotting, CRISPR-Cas9, RNAi, and transgenic GM crops."
+references:
+  videos:
+    - youtube: CDw4WPng2iE
+    - youtube: DIM38NlkWEo
+    - youtube: ELz3MIjZpgA
+    - youtube: jAhjPd4uNFY
+  links:
+    - "[Restriction Enzyme Digest Simulation - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:1fb8b9d5:lx_simulation:1)"
+    - "[Verifying a Recombinant Plasmid by Gel Electrophoresis - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:b740f160:lx_simulation:1)"
+    - "[Gel Electrophoresis Virtual Lab - Learn.Genetics](https://learn.genetics.utah.edu/content/labs/gel/)"
+    - "[Agarose Gel Electrophoresis Virtual Lab - Amrita Virtual Labs](https://vlab.amrita.edu/?sub=3&brch=77&sim=1375&cnt=2)"
+    - "[Genetic Engineering Interactive - ABPI Schools](https://www.abpischools.org.uk/topics/genetic-engineering/genetic-engineering/)"
+    - "[Enzymatic! Virtual Lab & Game - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/enzymatichtml5page.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 17: Biotechnology and Genomics"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/17-introduction"
+    - b2:
+        title: "Microbiology — Chapter 12: Modern Applications of Microbial Genetics"
+        authors:
+          - "Nina Parker"
+          - "Mark Schneegurt"
+          - "Anh-Hue Thi Tu"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/microbiology/pages/12-1-microbes-and-the-tools-of-genetic-engineering"
 ---
 
 # Chapter 4: Principles and Processes of Biotechnology

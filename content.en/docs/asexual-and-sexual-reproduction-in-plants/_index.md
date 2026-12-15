@@ -5,9 +5,36 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 1 content from the Tamil Nadu Class 12 Botany textbook."
+  - asexual-and-sexual-reproduction-in-plants
+summary: "Covers asexual and vegetative reproduction in plants, flower structure, microsporogenesis, megasporogenesis, pollination, double fertilization, endosperm and embryo development, seed structure, apomixis, polyembryony, and parthenocarpy."
+references:
+  videos:
+    - youtube: QMBGMUgAqCs
+    - youtube: ExaQ8shhkw8
+    - youtube: R8_ScKzLAfE
+    - youtube: zBWd5eMP1V8
+  links:
+    - "[Parts of a Plant: Anatomy and Structure Virtual Lab - LabXchange](https://www.labxchange.org/activities/parts-of-a-plant/lb:LabXchange:ba50239a:lx_simulation:1)"
+    - "[Plant Reproduction Strategies Game - Legends of Learning](https://www.free-learning-games.com/en/game/1329)"
+    - "[Seed Dispersal & Germination Investigation - Concord Consortium](https://staff.concord.org/~btinker/GL/web/seeds/english/intro_seeds_s.htm)"
+    - "[One Bad Apple and Ethylene (Fruit Ripening & Seed Dispersal) - Biology Simulations](https://www.biologysimulations.com/post/one-bad-apple-and-ethylene)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 32: Plant Reproduction"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/32-introduction"
+    - b2:
+        title: "Botany in Hawaiʻi — Section 5.2: Plant Reproduction: Pollination and Fertilization"
+        authors:
+          - "Daniela Dutra Elliott"
+          - "Paula Mejia Velasquez"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_in_Hawaii_(Daniela_Dutra_Elliott_and_Paula_Mejia_Velasquez)/05%3A_Flowers_fruits_and_seeds/5.02%3A_Plant_reproduction-_pollination_and_fertilization"
 ---
 
 # Chapter 1: Asexual and Sexual Reproduction in Plants

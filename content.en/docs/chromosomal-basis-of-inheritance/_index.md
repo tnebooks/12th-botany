@@ -4,9 +4,40 @@ weight: 3
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 3 content from the Tamil Nadu Class 12 Botany textbook."
+  - chromosomal-basis-of-inheritance
+summary: "Covers the chromosomal theory of inheritance, linkage and crossing over, genetic mapping, multiple alleles and self-sterility in Nicotiana, gene and chromosomal mutations, eukaryotic DNA replication, transcription, RNA splicing and editing, translation, and transposable elements."
+references:
+  videos:
+    - youtube: cu2PLKWucno
+    - youtube: wrtLyLwt51o
+    - youtube: vl6Vlf2thvI
+    - youtube: oefAI2x2CQM
+  links:
+    - "[Snurfle Meiosis & Genetics (Crossing Over & Linkage) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[DNA Replication Interactive - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/replicationinteractivepage.html)"
+    - "[Protein Synthesis Race - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/protsynthracehtml5page.html)"
+    - "[Transcribe and Translate a Gene - Learn.Genetics](https://learn.genetics.utah.edu/content/basics/txtl/)"
+    - "[Modeling Transcription Simulation - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:2c351f10:lx_simulation:1)"
+    - "[Modeling Translation Simulation - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:38263465:lx_simulation:1)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 13: Modern Understandings of Inheritance"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/13-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 15: Genes and Proteins"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/15-introduction"
 ---
 
 # Chapter 3: Chromosomal Basis of Inheritance

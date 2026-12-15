@@ -5,9 +5,42 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 2 content from the Tamil Nadu Class 12 Botany textbook."
+  - classical-genetics
+summary: "Covers heredity and variation, Mendel's laws of inheritance, monohybrid, dihybrid, test and back crosses, intragenic and intergenic gene interactions (incomplete dominance, codominance, epistasis), polygenic inheritance, cytoplasmic inheritance, and atavism."
+references:
+  videos:
+    - youtube: 3f_eisNPpnc
+    - youtube: jLmoJPxihjA
+    - youtube: i-0rSv6oxSY
+    - youtube: Ox4bHA9fGGY
+  links:
+    - "[Virtual Genetics Lab: Tomato Plants, Traits & Mendelian Inheritance - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:3727607c:lx_simulation:1)"
+    - "[Punnett Squares: Predict the Offspring - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:812712f2:lx_simulation:1)"
+    - "[Snurfle Meiosis & Genetics 2 (Dihybrid Crosses) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[Pigeonetics (Mendelian & Non-Mendelian Inheritance Game) - Learn.Genetics](https://learn.genetics.utah.edu/content/pigeons/)"
+    - "[Heredity I: Monohybrid & Dihybrid Cross Simulator - Biology Simulations](https://www.biologysimulations.com/heredity-i)"
+    - "[Garden Gene Genius - ASU Ask A Biologist](https://askabiologist.asu.edu/games-and-simulations/genetics-game)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 12: Mendel's Experiments and Heredity"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/12-introduction"
+    - b2:
+        title: "The Science of Plants — Chapter 14: Variation and Plant Breeding"
+        authors:
+          - "Tom Michaels"
+          - "Matt Clark"
+          - "Emily Hoover"
+          - "Laura Irish"
+          - "Alan Smith"
+          - "Emily Tepe"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/14%3A_Variation_and_Plant_Breeding"
 ---
 
 # Chapter 2: Classical Genetics

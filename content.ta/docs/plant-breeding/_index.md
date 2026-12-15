@@ -4,9 +4,38 @@ weight: 9
 tags:
     - mid-term-2
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 9 content from the Tamil Nadu Class 12 Botany textbook."
+  - plant-breeding
+summary: "தாவரங்களை வளர்ப்புச் சூழலுக்கு உட்படுத்துதல் மற்றும் வேளாண்மையின் தோற்றம், இயற்கை வேளாண்மை மற்றும் உயிரி உரங்கள், பாரம்பரியப் பயிர்பெருக்க முறைகள் (தாவர அறிமுகம், தேர்வு செய்தல், கலப்புறுத்தல், கலப்பின வீரியம், சடுதிமாற்ற மற்றும் பன்மடியப் பயிர்பெருக்கம்), பசுமைப் புரட்சி, நவீனப் பயிர்பெருக்க நுட்பங்கள் மற்றும் விதைப் பாதுகாப்பு மற்றும் சேமிப்பு ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: -Oo27ytnpKI
+    - youtube: NljAnaBzL-E
+    - youtube: 4cdGtl0E640
+    - youtube: Gied0v0ToY4
+  links:
+    - "[தக்காளி தாவரங்கள் மற்றும் தேர்வு இனப்பெருக்கம் மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:3727607c:lx_simulation:1)"
+    - "[கார்டன் ஜீன் ஜீனியஸ் (தாவர இனப்பெருக்க விளையாட்டு) - ASU Ask A Biologist](https://askabiologist.asu.edu/games-and-simulations/genetics-game)"
+    - "[மக்கள் தொகை மரபியல் மற்றும் அல்லீல் தேர்வு உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/population-genetics)"
+    - "[இயற்கைத் தேர்வு மற்றும் பண்புப் பாரம்பரிய உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/natural-selection)"
+  books:
+    - b1:
+        title: "Crop Improvement — Chapter 1.1: Basic Principles of Plant Breeding"
+        authors:
+          - "Walter P. Suza"
+          - "Kendall R. Lamkey"
+        publisher: "Iowa State University Digital Press / Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Agriculture_and_Horticulture/Crop_Improvement_(Suza_and_Lamkey)/01%3A_Chapters/1.01%3A_Basic_Principles_of_Plant_Breeding"
+    - b2:
+        title: "The Science of Plants — Chapter 14: Variation and Plant Breeding"
+        authors:
+          - "Tom Michaels"
+          - "Matt Clark"
+          - "Emily Hoover"
+          - "Laura Irish"
+          - "Alan Smith"
+          - "Emily Tepe"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/14%3A_Variation_and_Plant_Breeding"
 ---
 
 # பாடம் 9: பயிர் பெருக்கம்

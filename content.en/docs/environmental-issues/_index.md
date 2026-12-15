@@ -4,9 +4,38 @@ weight: 8
 tags:
     - mid-term-2
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 8 content from the Tamil Nadu Class 12 Botany textbook."
+  - environmental-issues
+summary: "Covers greenhouse effect and global warming, ozone depletion, agroforestry and social forestry, deforestation and afforestation, agrochemical impacts, alien invasive species, IUCN conservation and endemism, carbon sequestration and biochar, rainwater harvesting, waste management, EIA, and GIS."
+references:
+  videos:
+    - youtube: aNWgDJxn1KE
+    - youtube: aU6pxSNDPhs
+    - youtube: PJdz4gCG6pA
+    - youtube: gYNAtw1c7hI
+  links:
+    - "[The Greenhouse Effect Interactive Simulation - PhET](https://phet.colorado.edu/sims/html/greenhouse-effect/1.1.1/xhtml/greenhouse-effect_all.xhtml)"
+    - "[Greenhouse Effect Interactive Game - BioMan Biology](https://www.biomanbio.com/HTML5GamesandLabs/EcoGames/greenhouse-effect-page.html)"
+    - "[Bioaccumulation and Biomagnification Simulation - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/biomaghtml5page.html)"
+    - "[Biodiversity & Simpson's Index Simulation - Biology Simulations](https://www.biologysimulations.com/biodiversity)"
+    - "[Population Growth Patterns & Carrying Capacity - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:a055e607:lx_simulation:1)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 47: Conservation Biology and Biodiversity"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/47-introduction"
+    - b2:
+        title: "Botany — Chapter 5: Ecology and Conservation"
+        authors:
+          - "Melissa Ha"
+          - "Maria Morrow"
+          - "Kammy Algiers"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/05%3A_Ecology_and_Conservation"
 ---
 
 # Chapter 8: Environmental Issues
