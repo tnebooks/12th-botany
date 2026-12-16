@@ -4,9 +4,40 @@ weight: 5
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 5 content from the Tamil Nadu Class 12 Botany textbook."
+  - plant-tissue-culture
+summary: "முழு ஆக்குத்திறன், வேறுபாடுறுதல் மற்றும் வேறுபாடிழத்தல், தாவரத் திசு வளர்ப்பு ஆய்வக வசதிகள் மற்றும் MS ஊடகம், கேலஸ் மற்றும் புரோட்டோபிளாஸ்ட் வளர்ப்பு, உடல் கருவுருவாக்கம் மற்றும் உறுப்பு உருவாக்கம், நுண்பெருக்கம், செயற்கை விதைகள், உறைபதனம், அறிவுசார் சொத்துரிமை மற்றும் உயிரிப் பாதுகாப்பு ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: AK5ZxIVE_HE
+    - youtube: yJmXgyFIML4
+    - youtube: yGLbsz4AK5M
+    - youtube: ZPuX-gGaNPs
+  links:
+    - "[தாவர திசு வளர்ப்பு அடிப்படைகள் மெய்நிகர் ஆய்வகம் - Virtual Labs](https://cbi-au.vlabs.ac.in/exp/plant-tissue-culture/)"
+    - "[குளோனிங் மற்றும் திசு வளர்ப்பு ஊடாடும் பயிற்சி - ABPI Schools](https://www.abpischools.org.uk/topics/cloning/what-is-cloning/)"
+    - "[மைக்ரோபிப்பெட்டிங் கரைசல்கள் மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:4eecf5fe:lx_simulation:1)"
+    - "[செல் எக்ஸ்புளோரர் மற்றும் நுண்ணுறுப்புகள் ஆய்வகம் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Cellgames/Cells.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Section 32.3: Asexual Reproduction & Plant Propagation"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax / Biology LibreTexts"
+        edition: "2nd Edition"
+        url: "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/General_Biology_1e_(OpenStax)/6%3A_Plant_Structure_and_Function/32%3A_Plant_Reproduction/32.3%3A_Asexual_Reproduction"
+    - b2:
+        title: "The Science of Plants — Plant Tissue Culture & GMOs"
+        authors:
+          - "Tom Michaels"
+          - "Matt Clark"
+          - "Emily Hoover"
+          - "Laura Irish"
+          - "Alan Smith"
+          - "Emily Tepe"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/15%3A_Invasive_plants_and_GMOs/15.02%3A_GMOs"
 ---
 
 # பாடம் 5: தாவர திசு வளர்ப்பு

@@ -4,9 +4,40 @@ weight: 5
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 5 content from the Tamil Nadu Class 12 Botany textbook."
+  - plant-tissue-culture
+summary: "Covers cellular totipotency, differentiation and dedifferentiation, plant tissue culture laboratory setup and MS medium, callus and protoplast culture, somatic embryogenesis and organogenesis, micropropagation, artificial seeds, cryopreservation, intellectual property rights, and biosafety."
+references:
+  videos:
+    - youtube: eYIpdYAzXiQ
+    - youtube: DnMbG4gn8iI
+    - youtube: D9XiAcrjwsA
+    - youtube: CICxrkDX7_w
+  links:
+    - "[Basics of Plant Tissue Culture Virtual Lab - Virtual Labs](https://cbi-au.vlabs.ac.in/exp/plant-tissue-culture/)"
+    - "[Cloning Interactive (Plant Cuttings & Cell Culture) - ABPI Schools](https://www.abpischools.org.uk/topics/cloning/what-is-cloning/)"
+    - "[Micropipetting Solutions Virtual Lab - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:4eecf5fe:lx_simulation:1)"
+    - "[Cell Explorer & Organelle Lab - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Cellgames/Cells.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Section 32.3: Asexual Reproduction & Plant Propagation"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax / Biology LibreTexts"
+        edition: "2nd Edition"
+        url: "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/General_Biology_1e_(OpenStax)/6%3A_Plant_Structure_and_Function/32%3A_Plant_Reproduction/32.3%3A_Asexual_Reproduction"
+    - b2:
+        title: "The Science of Plants — Plant Tissue Culture & GMOs"
+        authors:
+          - "Tom Michaels"
+          - "Matt Clark"
+          - "Emily Hoover"
+          - "Laura Irish"
+          - "Alan Smith"
+          - "Emily Tepe"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/15%3A_Invasive_plants_and_GMOs/15.02%3A_GMOs"
 ---
 
 # Chapter 5: Plant Tissue Culture

@@ -4,9 +4,36 @@ weight: 7
 tags:
     - mid-term-2
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 7 content from the Tamil Nadu Class 12 Botany textbook."
+  - ecosystem
+summary: "Covers ecosystem structure and biotic/abiotic components, PAR and primary productivity, trophic levels, energy flow, food chains and food webs, ecological pyramids, decomposition, carbon and phosphorus biogeochemical cycles, ecosystem services, and plant succession."
+references:
+  videos:
+    - youtube: oZtUFJAJ3lU
+    - youtube: srpl5YRw-_U
+    - youtube: wGfOoRrICto
+    - youtube: uqEUzgVAF6g
+  links:
+    - "[Succession Interactive (Primary & Secondary Succession) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/succession_interactive.html)"
+    - "[Carbon Quest: Carbon Cycle Interactive - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/carbonquest-page.html)"
+    - "[Ecology Virtual Lab: Plant and Snail Ecosystem - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:8b24504e:lx_simulation:1)"
+    - "[Population Dynamics & Food Chain Simulation - Biology Simulations](https://www.biologysimulations.com/population-dynamics)"
+    - "[Population Ecology Virtual Lab I - Virtual Labs](https://pev-au.vlabs.ac.in/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 46: Ecosystems"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/46-introduction"
+    - b2:
+        title: "General Ecology — Chapter 18: Ecological Succession"
+        authors:
+          - "Tara Jo Holmberg"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Courses/CT_State_Northwestern/General_Ecology_Ecology/Chapter_18%3A_Ecological_Succession"
 ---
 
 # Chapter 7: Ecosystem

@@ -4,9 +4,38 @@ weight: 9
 tags:
     - mid-term-2 
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 9 content from the Tamil Nadu Class 12 Botany textbook."
+  - plant-breeding
+summary: "Covers plant domestication and the origin of agriculture, organic agriculture and biofertilizers, conventional plant breeding methods (introduction, selection, hybridization, heterosis, mutation and polyploid breeding), the Green Revolution, modern New Breeding Techniques, and seed protection and storage."
+references:
+  videos:
+    - youtube: 5ryUVuISxzg
+    - youtube: fHS-OY9XDZc
+    - youtube: IYci5cyjVLA
+    - youtube: uVWsDUWRgT4
+  links:
+    - "[Virtual Genetics Lab: Tomato Plants & Selective Breeding - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:3727607c:lx_simulation:1)"
+    - "[Garden Gene Genius (Plant Breeding Game) - ASU Ask A Biologist](https://askabiologist.asu.edu/games-and-simulations/genetics-game)"
+    - "[Population Genetics & Allele Selection Simulation - Biology Simulations](https://www.biologysimulations.com/population-genetics)"
+    - "[Natural Selection & Trait Inheritance Simulation - Biology Simulations](https://www.biologysimulations.com/natural-selection)"
+  books:
+    - b1:
+        title: "Crop Improvement — Chapter 1.1: Basic Principles of Plant Breeding"
+        authors:
+          - "Walter P. Suza"
+          - "Kendall R. Lamkey"
+        publisher: "Iowa State University Digital Press / Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Agriculture_and_Horticulture/Crop_Improvement_(Suza_and_Lamkey)/01%3A_Chapters/1.01%3A_Basic_Principles_of_Plant_Breeding"
+    - b2:
+        title: "The Science of Plants — Chapter 14: Variation and Plant Breeding"
+        authors:
+          - "Tom Michaels"
+          - "Matt Clark"
+          - "Emily Hoover"
+          - "Laura Irish"
+          - "Alan Smith"
+          - "Emily Tepe"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/14%3A_Variation_and_Plant_Breeding"
 ---
 
 # Chapter 9: Plant Breeding

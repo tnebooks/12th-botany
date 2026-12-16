@@ -5,9 +5,42 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - science
-  - botany
-summary: "தமிழ்நாடு 12ஆம் வகுப்பு தாவரவியல் பாடநூல் பாடம் 2."
+  - classical-genetics
+summary: "பாரம்பரியம் மற்றும் வேறுபாடுகள், மெண்டலின் பாரம்பரிய விதிகள், ஒருபண்பு மற்றும் இருபண்புக் கலப்பு, சோதனை மற்றும் பிற்கலப்பு, மரபணு இடைச்செயல்கள் (முழுமையற்ற ஓங்குத்தன்மை, இணை ஓங்குத்தன்மை, மறைத்தல்), பல்மரபணு பாரம்பரியம், சைட்டோபிளாச பாரம்பரியம் மற்றும் முன்னோர் பண்பு மீட்சி ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: cj2n5hFi-yY
+    - youtube: GnQPuiRC-Nc
+    - youtube: 7Tp2RnNK2ac
+    - youtube: 4YZ3h-YVZzI
+  links:
+    - "[தக்காளி தாவரங்கள் மற்றும் மெண்டலிய பாரம்பரிய மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:3727607c:lx_simulation:1)"
+    - "[பன்னட் கட்டம்: சந்ததி கணிப்பு உருவகப்படுத்துதல் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:812712f2:lx_simulation:1)"
+    - "[ஸ்நர்ஃபிள் மியாசிஸ் & மரபியல் 2 (இருபண்புக் கலப்பு) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[பிஜியோனெடிக்ஸ் மரபியல் விளையாட்டு - Learn.Genetics](https://learn.genetics.utah.edu/content/pigeons/)"
+    - "[மரபியல் I: ஒருபண்பு மற்றும் இருபண்புக் கலப்பு உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/heredity-i)"
+    - "[கார்டன் ஜீன் ஜீனியஸ் (தாவர மரபியல் விளையாட்டு) - ASU Ask A Biologist](https://askabiologist.asu.edu/games-and-simulations/genetics-game)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 12: Mendel's Experiments and Heredity"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/12-introduction"
+    - b2:
+        title: "The Science of Plants — Chapter 14: Variation and Plant Breeding"
+        authors:
+          - "Tom Michaels"
+          - "Matt Clark"
+          - "Emily Hoover"
+          - "Laura Irish"
+          - "Alan Smith"
+          - "Emily Tepe"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/14%3A_Variation_and_Plant_Breeding"
 ---
 
 # பாடம் 2: பாரம்பரிய மரபியல்

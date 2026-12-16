@@ -4,9 +4,36 @@ weight: 6
 tags:
     - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 6 content from the Tamil Nadu Class 12 Botany textbook."
+  - principles-of-ecology
+summary: "சூழ்நிலையியல் படிநிலைகள், புவிவாழிடம் மற்றும் செயல்வாழிடம், காலநிலை, மண், நிலப்பரப்பு மற்றும் உயிரி காரணிகள், நீர்வாழ், வறண்ட நில, வளநில, தொற்று மற்றும் உவர்நிலத் தாவரங்களின் தக அமைவுகள், மற்றும் கனி மற்றும் விதைப் பரவுதல் முறைகள் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: PSz-p4bTv6U
+    - youtube: JjT8QN4drCI
+    - youtube: u-6vn8l3BXE
+    - youtube: 1VBi3pWXskk
+  links:
+    - "[சூரியகாந்தி வளர்ச்சி ஆய்வகம் (காலநிலை மற்றும் மண் காரணிகள்) - Virtual Science Teachers](https://virtualscienceteachers.org/plant-growth-simulation/)"
+    - "[சவ்வூடுபரவல் மற்றும் நீர் சமநிலை மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:dfed84f4:lx_simulation:1)"
+    - "[இயற்கைத் தேர்வு மற்றும் தக அமைவு உருவகப்படுத்துதல் - PhET](https://phet.colorado.edu/en/simulations/natural-selection)"
+    - "[போட்டி மற்றும் செயல்வாழிடம் உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/ecology)"
+    - "[விதைப் பரவுதல் மற்றும் வளர்ச்சி ஆய்வு - Concord Consortium](https://staff.concord.org/~btinker/GL/web/seeds/english/intro_seeds_s.htm)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 44: Ecology and the Biosphere"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/44-introduction"
+    - b2:
+        title: "A Photographic Atlas for Botany — Section 13.3.1: Adaptations to Water Availability"
+        authors:
+          - "Maria Morrow"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/A_Photographic_Atlas_for_Botany_(Morrow)/13%3A_Leaves/13.03%3A_Eudicot_Leaves/13.3.01%3A_Adaptations_to_Water_Availability"
 ---
 
 # பாடம் 6: சூழ்நிலையியல் கோட்பாடுகள்

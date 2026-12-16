@@ -2,9 +2,37 @@
 title: "Economically Useful Plants and Entrepreneurial Botany"
 weight: 10
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 10 content from the Tamil Nadu Class 12 Botany textbook."
+  - economically-useful-plants-and-entrepreneurial-botany
+summary: "Covers economically important food plants (cereals, millets, pulses, vegetables, fruits, nuts, sugars, oil seeds, beverages), spices, fibres, timber, latex, pulpwood, dyes, cosmetics, traditional medical systems (Siddha, Ayurveda) and medicinal plants, and entrepreneurial botany (mushroom cultivation, SCP, seaweed liquid fertilizer, organic farming, terrarium)."
+references:
+  videos:
+    - youtube: eLt9itd3KhA
+    - youtube: IcCBeevDA7I
+    - youtube: QpkKW45cHaA
+    - youtube: 9Tq9rWG8n54
+  links:
+    - "[Photosynthesis Interactive! - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/PhotoRespgames/photointeractivehtml5page.html)"
+    - "[Photosynthesis & Respiration Game - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/PhotoRespgames/photoresphtml5page.html)"
+    - "[Sunflower Growth Lab (Soil Nutrients & Cultivation) - Virtual Science Teachers](https://virtualscienceteachers.org/plant-growth-simulation/)"
+    - "[Nitrogen Cycle & Soil Fertility Interactive - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/ecology.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 30: Seed Plants"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/30-introduction"
+    - b2:
+        title: "Botany — Section 2.3.1: Introduction to Fungi & Mushrooms"
+        authors:
+          - "Melissa Ha"
+          - "Maria Morrow"
+          - "Kammy Algiers"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/02%3A_Biodiversity_(Organismal_Groups)/2.03%3A_Fungi/2.3.01%3A_Introduction_to_Fungi"
 ---
 
 # Chapter 10: Economically Useful Plants and Entrepreneurial Botany
