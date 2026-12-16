@@ -8,6 +8,70 @@ categories:
 summary: "முழு ஆக்குத்திறன், வேறுபாடுறுதல் மற்றும் வேறுபாடிழத்தல், தாவரத் திசு வளர்ப்பு ஆய்வக வசதிகள் மற்றும் MS ஊடகம், கேலஸ் மற்றும் புரோட்டோபிளாஸ்ட் வளர்ப்பு, உடல் கருவுருவாக்கம் மற்றும் உறுப்பு உருவாக்கம், நுண்பெருக்கம், செயற்கை விதைகள், உறைபதனம், அறிவுசார் சொத்துரிமை மற்றும் உயிரிப் பாதுகாப்பு ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "திசு வளர்ப்பின் அடிப்படைக் கொள்கைகள்"
+        desc: "தாவர திசு வளர்ப்பின் அடிப்படை கொள்கைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40e650e2-9981-4143-a460-fc98100d4604.mp4"
+    - custom:
+        title: "தாவரத் திசு வளர்ப்பிற்கான அடிப்படை ஆய்வக வசதிகள்"
+        desc: "தாவரத் திசு வளர்ப்பிற்கான அடிப்படை ஆய்வக வசதிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c161cf0-ee7a-11ed-85b4-b18f6e000ee5.mp4"
+    - custom:
+        title: "தாவரத் திசு வளர்ப்பில் அடங்கியுள்ள தொழில்நுட்பமுறை பகுதி 2"
+        desc: "தாவரத் திசு வளர்ப்பில் அடங்கியுள்ள அடிப்படைத் தொழில்நுட்ப முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee7859c0-5f93-11ee-ac96-09b8f18d198e.mp4"
+    - custom:
+        title: "தாவரத் திசு வளர்ப்பில் அடங்கியுள்ள தொழில்நுட்பமுறை"
+        desc: "தாவரத் திசு வளர்ப்பில் அடங்கியுள்ள அடிப்படைத் தொழில்நுட்பமுற"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c6be81a0-24ad-11ee-a865-b36e9c16fe50.mp4"
+    - custom:
+        title: "உறுப்பு வளர்ப்பு"
+        desc: "திசு வளர்ப்பின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a7949420-c572-11ee-a3a6-c74e39fa27d7.mp4"
+    - custom:
+        title: "புரோட்டோபிளாஸ்ட் வளர்ப்பு"
+        desc: "திசு வளர்ப்பின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c85093f0-7278-11ee-ac08-6d8dce0670be.mp4"
+    - custom:
+        title: "இரண்டாம் நிலை வளர்சிதை மாற்றப் பொருட்கள்"
+        desc: "செல் மிதவை வளர்ப்ப"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c91-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "உடல கருவுருவாக்கம்"
+        desc: "தாவரங்களின் மீளுருவாக்க வழித்தடம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f9-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "உடல் நகல் சார் மற்றும் கேமீட்டக நகல்சார் வேறுபாடுகள்"
+        desc: "தாவரங்களின் மீளுருவாக்க வழித்தடம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c94-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "வாழையில் நுண்பெருக்கம்"
+        desc: "தாவரத் திசு வளர்ப்பின் பயன்பாடுக"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f3-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "செயற்கை விதைகள்"
+        desc: "தாவரத் திசு வளர்ப்பின் பயன்பாடுக"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3e7-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மரபணுவளக்கூறைப் பாதுகாத்தல் மற்றும் உறைகுளிர்பாதுகாத்தல்"
+        desc: "தாவர மரபணுசார் வளங்களைப் பாதுகாத்தல"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ac562230-0013-11f0-a525-e511cf6553d7.mp4"
+    - custom:
+        title: "மரபணு வளக்கூறு பாதுகாப்பு"
+        desc: "தாவர மரபணுசார் வளங்களைப் பாதுகாத்தல"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f6-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "உறைகுளிர் பாதுகாப்பு"
+        desc: "தாவர மரபணுசார் வளங்களைப் பாதுகாத்தல"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f0-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "அறிவுசார் சொத்துரிமை"
+        desc: "அறிவுசார் சொத்துரிம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61193800-12b4-11ee-88fb-7ddb4a49051c.mp4"
+    - custom:
+        title: "மரபணுப் பொறியியல் மதிப்பீட்டு குழு"
+        desc: "அறிவுசார் சொத்துரிம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f096e290-12a8-11ee-88fb-7ddb4a49051c.mp4"
     - youtube: AK5ZxIVE_HE
     - youtube: yJmXgyFIML4
     - youtube: yGLbsz4AK5M

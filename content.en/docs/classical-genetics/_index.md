@@ -9,6 +9,86 @@ categories:
 summary: "Covers heredity and variation, Mendel's laws of inheritance, monohybrid, dihybrid, test and back crosses, intragenic and intergenic gene interactions (incomplete dominance, codominance, epistasis), polygenic inheritance, cytoplasmic inheritance, and atavism."
 references:
   videos:
+    - custom:
+        title: "Introduction to Genetics"
+        desc: "Genetics- Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c8e-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Variations"
+        desc: "Heredity and variation - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c8b-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Gregor Johann Mendel Father of Genetics"
+        desc: "Mendelism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bc9a-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Reasons for Mendel's Success"
+        desc: "Mendelism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bc97-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Mendel’s Experimental System – The Garden Pea"
+        desc: "Mendelism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c138ff0-e6ad-11ed-ad60-49601203791f.mp4"
+    - custom:
+        title: "The answer for the genetic mystery of Mendel's White flowers"
+        desc: "Mendelism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c97-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Terminology related to Mendelism"
+        desc: "Mendelism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bca0-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Mendel's Laws of Heredity"
+        desc: "Mendelism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bc9d-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Monohybrid Cross and Test Cross"
+        desc: "Monohybrid cross"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/854e1430-e504-11ed-820f-a183c4080d02.mp4"
+    - custom:
+        title: "Dihybrid Cross Hands on"
+        desc: "Monohybrid cross"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c57-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "Molecular explanation of round and wrinkled Peas"
+        desc: "Monohybrid cross"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c72-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "Dihybrid Test Cross"
+        desc: "Monohybrid cross"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c69-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "Co-Dominance and Incomplete Dominance"
+        desc: "Intragenic interactions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/22b4d250-11e6-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "Lethal Genes"
+        desc: "Intragenic interactions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c6f-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "Lethal genes"
+        desc: "Intragenic interactions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b8da706-da11-468a-a95f-07533070d642.mp4"
+    - custom:
+        title: "Pleiotropy"
+        desc: "Intragenic interactions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c84-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "Intergenic or Non-allelic interactions"
+        desc: "Intergenic interations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/237f9cf0-241e-11f0-95a1-cdfdfab599ba.mp4"
+    - custom:
+        title: "Intergenic & Non-Allelic Interactions(Part-2)"
+        desc: "Intergenic interations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5bdffe80-25b5-11f0-ad05-ebf5f0d59dde.mp4"
+    - custom:
+        title: "Polygenic Inheritance"
+        desc: "Polygenic Inheritance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb85bc50-dec6-11ed-959e-67596098650c.mp4"
+    - custom:
+        title: "Extra Chromosomal Inheritance"
+        desc: "Extra chromosomal inheritance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c66d98d0-e6af-11ed-ad60-49601203791f.mp4"
     - youtube: 3f_eisNPpnc
     - youtube: jLmoJPxihjA
     - youtube: i-0rSv6oxSY

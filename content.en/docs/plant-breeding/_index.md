@@ -8,6 +8,62 @@ categories:
 summary: "Covers plant domestication and the origin of agriculture, organic agriculture and biofertilizers, conventional plant breeding methods (introduction, selection, hybridization, heterosis, mutation and polyploid breeding), the Green Revolution, modern New Breeding Techniques, and seed protection and storage."
 references:
   videos:
+    - custom:
+        title: "Green manuring"
+        desc: "Organic Agriculture"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3ea-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Objectives And Steps Of Plant Breeding"
+        desc: "Plant Breeding"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0e8c1400-77f8-11ee-b096-bb5601f65b3a.mp4"
+    - custom:
+        title: "Plant Selection"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/38650100-7ee8-11ee-85a5-ebbbe3609a19.mp4"
+    - custom:
+        title: "Heterosis"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/226f58f1-81ff-406b-970f-00a0b6e2fe9e.mp4"
+    - custom:
+        title: "Mutation breeding"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3fc-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Mutation breeding - Part 1"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4aea7a02-a450-4548-ae59-0490b689017c.mp4"
+    - custom:
+        title: "Polyploid breeding"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3ed-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Polyploid breeding- Part 1"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa80b333-1e51-46e4-bad4-3f61739be27d.mp4"
+    - custom:
+        title: "Polyploid breeding- Part 2"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/73361bf6-b02a-4950-9372-bf69356660e2.mp4"
+    - custom:
+        title: "Green revolution"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1bb1c3b1-4297-4e7a-8b85-9e89a308130c.mp4"
+    - custom:
+        title: "Plant breeding for developing resistance to diseases"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc452cc5-8001-4d5d-8f77-08db583c80d7.mp4"
+    - custom:
+        title: "Plant breeding for developing resistance to insect Pests"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/686245c6-3bde-4c34-bf5e-390a54f76785.mp4"
+    - custom:
+        title: "Modern Plant Breeding"
+        desc: "Modern Plant Breeding"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1660c251-054b-4165-8f93-d4d283c9fbb9.mp4"
+    - custom:
+        title: "Traditional methods of Seed Protection"
+        desc: "Seed Protection"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/904730ed-c253-4729-87ad-8afc396429ab.mp4"
     - youtube: 5ryUVuISxzg
     - youtube: fHS-OY9XDZc
     - youtube: IYci5cyjVLA

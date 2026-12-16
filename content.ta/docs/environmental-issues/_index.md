@@ -8,6 +8,14 @@ categories:
 summary: "பசுமை இல்ல விளைவு மற்றும் புவி வெப்பமடைதல், ஓசோன் படலச் சிதைவு, வேளாண் மற்றும் சமூகக் காடுகள், காடழிப்பு மற்றும் காடு வளர்ப்பு, வேளாண் வேதிப்பொருட்களின் விளைவுகள், அயல்நாட்டு ஆக்கிரமிப்புத் தாவரங்கள், IUCN பாதுகாப்பு மற்றும் உள்நாட்டுத் தாவரங்கள், கார்பன் சேகரிப்பு, மழைநீர் சேகரிப்பு, கழிவு மேலாண்மை, EIA மற்றும் GIS ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "வேளாண் காடுகள்"
+        desc: "வனவியல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96254110-b7cc-11ef-a453-ffc34e7f049b.mp4"
+    - custom:
+        title: "சுற்றுசூழல் தாக்கமதிப்பீடு"
+        desc: "சுற்றுசூழல் தாக்கமதிப்பீடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a689ec90-61f6-11ee-a055-a177d4fb7df5.mp4"
     - youtube: cO1iwFE_ENM
     - youtube: gEI87PVz4MM
     - youtube: oFMBnWcpg5o

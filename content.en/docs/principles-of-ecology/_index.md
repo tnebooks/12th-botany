@@ -8,6 +8,54 @@ categories:
 summary: "Covers ecological hierarchy, habitat and niche, climatic, edaphic, topographic and biotic factors, morphological and anatomical adaptations of hydrophytes, xerophytes, mesophytes, epiphytes and halophytes, and fruit and seed dispersal mechanisms."
 references:
   videos:
+    - custom:
+        title: "Ecology"
+        desc: "Ecology Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e24ae93da26646ab958481c574a44556.mp4"
+    - custom:
+        title: "Light and temperature"
+        desc: "Ecological factors::Climatic Factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4b3d5540-fbb0-11ed-b1f5-27e542120322.mp4"
+    - custom:
+        title: "Water"
+        desc: "Ecological factors::Climatic Factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c929171aaa5247a0b9bf2b6212bdd1a8.mp4"
+    - custom:
+        title: "Wind"
+        desc: "Ecological factors::Climatic Factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/320e149fe4b74b75b16328edc3e2fb6b.mp4"
+    - custom:
+        title: "Fire"
+        desc: "Ecological factors::Climatic Factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e149bc40-8923-11ed-9d7d-a5b58f4f7a3a.mp4"
+    - custom:
+        title: "Soil"
+        desc: "Ecological factors::Edaphic factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4adba640-6710-11ed-b7b5-f724a7f15f2d.mp4"
+    - custom:
+        title: "Positive & Negative Interactions"
+        desc: "Ecological factors::Biotic factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ab5fa7e0-e78a-11ee-90a6-1da8db9eb618.mp4"
+    - custom:
+        title: "Adaptations of Hydrophytes & Xerophytes"
+        desc: "Ecological adaptations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7b8de030-76e4-11ed-bc3e-cd8b1117f6de.mp4"
+    - custom:
+        title: "Ecological Adaptations of Mesophytes & Epiphytes"
+        desc: "Ecological adaptations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e10efb90-8ebe-11ee-83c3-ff329b568f54.mp4"
+    - custom:
+        title: "Ecological Adaptations of Halophytes and Comparison Between the Different Types of Adaptations"
+        desc: "Ecological adaptations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/43297980-a30c-11ed-a069-2ba2310537a7.mp4"
+    - custom:
+        title: "Dispersal of Fruits and Seeds by Wind & Water"
+        desc: "Dispersal of Fruits and Seeds"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf665d50-ac63-11ed-8ab4-e9149a9b7608.mp4"
+    - custom:
+        title: "Dispersal of seeds & fruits by animals & explosive mechanism"
+        desc: "Dispersal of Fruits and Seeds"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/41b5c150-b38b-11ed-b6ea-49e6d0ba152e.mp4"
     - youtube: rwCqIYc6FLc
     - youtube: tiaFqgbq1hM
     - youtube: b8avl_V8Jbo

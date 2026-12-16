@@ -9,6 +9,82 @@ categories:
 summary: "Covers asexual and vegetative reproduction in plants, flower structure, microsporogenesis, megasporogenesis, pollination, double fertilization, endosperm and embryo development, seed structure, apomixis, polyembryony, and parthenocarpy."
 references:
   videos:
+    - custom:
+        title: "Vegetative reproduction in root, stem and leaf"
+        desc: "Vegetative reproduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5da4b1a0-fac1-11ed-8a5f-950b035dec29.mp4"
+    - custom:
+        title: "Artificial methods - Cutting and grafting"
+        desc: "Vegetative reproduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ee4f0e0-f0c3-11ed-87e2-e13a4750c2bf.mp4"
+    - custom:
+        title: "Layering and advantages and disadvantages of conventional methods"
+        desc: "Vegetative reproduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ce8153b0-ffbc-11ed-ad07-cf3cfad81187.mp4"
+    - custom:
+        title: "Types of gametic fusion"
+        desc: "Sexual Reproduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa460fd0-8463-4e45-83e7-9c9dcf0f3a60.mp4"
+    - custom:
+        title: "Male Reproductive part - Androecium - Part 1"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a4f7470-d7cd-11ee-91da-23164bcc276b.mp4"
+    - custom:
+        title: "Microsporogenesis"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ecac2c0-3de9-11ef-8f5c-ed13ea380adc.mp4"
+    - custom:
+        title: "Male Reproductive Part : Androecium - Part 2"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0ed7f80-125e-11ee-9d0c-73f48b7f1d19.mp4"
+    - custom:
+        title: "Types of ovule"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/141908a0-f0c2-11ed-8f02-ddba63d28a06.mp4"
+    - custom:
+        title: "Megasporogenesis"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13af3f00-2b1e-11ef-9f3e-a16291c90482.mp4"
+    - custom:
+        title: "Pollination"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3db-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Autogamy"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3c0-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "agents of pollination - Anemophily"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3bd-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Pollination by water"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3d5-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Pollination in Maize"
+        desc: "Pre-fertilization: structures and events"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3d8-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Events Of Fertilization"
+        desc: "Fertilization"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9835fda0-ddf3-11ed-8b1e-c1f3070ffdec.mp4"
+    - custom:
+        title: "Endosperm and its types"
+        desc: "Post Fertilization: structures and event"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c4c2bf0-2327-11ef-af80-29f53adc8888.mp4"
+    - custom:
+        title: "Dicot seed and Monocot seed"
+        desc: "Post Fertilization: structures and event"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d1963e0-1dcb-11ef-a402-5f28f6f0f3f1.mp4"
+    - custom:
+        title: "Apomixis"
+        desc: "Apomixis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/af32eaa0-3d37-11ef-819d-915805f74b7c.mp4"
+    - custom:
+        title: "Parthenocarpy and Its Significance"
+        desc: "Parthenocarpy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f633ef20-ddf8-11ed-8b1e-c1f3070ffdec.mp4"
     - youtube: QMBGMUgAqCs
     - youtube: ExaQ8shhkw8
     - youtube: R8_ScKzLAfE
