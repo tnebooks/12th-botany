@@ -8,6 +8,118 @@ categories:
 summary: "நொதித்தல் மற்றும் தனிச்செல் புரதம் போன்ற பாரம்பரிய உயிரிதொழில்நுட்ப முறைகள், மறுகூட்டிணைவு DNA தொழில்நுட்பம், மரபணுப் பொறியியல் கருவிகள் (தடைகட்டு நொதிகள், DNA லைகேஸ், தாங்கிக்கடத்திகள்), மரபணு மாற்ற முறைகள், மறுகூட்டிணைவுத் தேர்வு, பிளாட்டிங் நுட்பங்கள், CRISPR-Cas9, RNAi மற்றும் மரபணு மாற்றப்பட்ட பயிர்கள் ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "மரபணு சார் பொறியியல் மற்றும் மறுகூட்டிணைவு DNA தொழில்நுட்பம்"
+        desc: "நவீன உயிரித�ொழில்நுட்பத்தில் ஏற்பட்டுள்ள முன்னேற்றங்க"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4252810-45f4-11ef-9574-71d38ab8a14f.mp4"
+    - custom:
+        title: "உயிரி வினைகலன்"
+        desc: "நவீன உயிரித�ொழில்நுட்பத்தில் ஏற்பட்டுள்ள முன்னேற்றங்க"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b52-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தொழிற்சாலையில் நொதித்தலின் பயன்பாடுகள்"
+        desc: "நவீன உயிரித�ொழில்நுட்பத்தில் ஏற்பட்டுள்ள முன்னேற்றங்க"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b4c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தனி செல் புரதம்"
+        desc: "நவீன உயிரித�ொழில்நுட்பத்தில் ஏற்பட்டுள்ள முன்னேற்றங்க"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b85-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தாங்கிக்கடத்தி"
+        desc: "மரபணுப் பொறியியலுக்கான கருவிகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f3862770-bfa1-11ef-9950-753141b1a5c4.mp4"
+    - custom:
+        title: "தாங்கிக்கடத்தி"
+        desc: "மரபணுப் பொறியியலுக்கான கருவிகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b91-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தங்கிக்கடத்தியின் வகைகள்"
+        desc: "மரபணுப் பொறியியலுக்கான கருவிகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b8e-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தகுந்த ஓம்புயிரி"
+        desc: "மரபணுப் பொறியியலுக்கான கருவிகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b7f-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தகுந்த ஓம்புயிரி"
+        desc: "மரபணுப் பொறியியலுக்கான கருவிகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e6591115-a29a-4d2a-b6a2-16ba36eb4c04.mp4"
+    - custom:
+        title: "நேரடி அல்லது தாங்கிக்கடத்தி அற்ற மரபணு மாற்றம்"
+        desc: "மரபணு மாற்ற முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e8dd63b0-4445-11ef-84df-4d9fd3e2fd15.mp4"
+    - custom:
+        title: "மறைமுக அல்லது தாங்கிக்கடத்தி வழி மரபணு மாற்றம்"
+        desc: "மரபணு மாற்ற முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0ba34290-42b4-11ef-9204-8d1c1b42170e.mp4"
+    - custom:
+        title: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b73-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மறுகூட்டிணைவு செல்களுக்கான சோதனை செய்தல்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/57225e4a-2cbd-42d8-aef6-4a197a7deae6.mp4"
+    - custom:
+        title: "உட்கரு அமில கலப்புரறுத்தம் - ஒற்றியெடுப்பு நடைமுறைகள்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b79-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மூலக்கூறு தொழில்நுட்பமுறைகள் - மரபணுப் பொருளினை பிரித்தெடுத்தலும், இலும மின்னாற்பிரித்தலும்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b7c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "ஒற்றியெடுப்பு நுட்பமுறைகள்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/17b5f020-4e7e-11ef-bd29-b3cd8a5d616e.mp4"
+    - custom:
+        title: "ஒற்றியெடுப்பு நுட்பமுறைகள்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b76-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "இலக்கு மரபணு விளைவை இலக்கு மரபணு விளைவை உயிராய்ந்தறிதல்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c388-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மரபணு தொகையத் தொடர்வரிசையாக்கமும் மற்றும் தாவர மரபணு தொகைய செயல்திட்டங்களும்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e7c456f0-57eb-11ef-b991-dd6a951b0010.mp4"
+    - custom:
+        title: "மரபணு தொகையத் தொடர்வரிசையாக்கமும் மற்றும் தாவர மரபணு தொகைய செயல்திட்டங்களும்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c38e-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மரபணுத் தொகைய சீர்வரிசையாக்கம் மற்றும் CRISPR Cas9"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e7a0010-4b56-11ef-971e-2bfb79d2402b.mp4"
+    - custom:
+        title: "மரபணுத் தொகைய சீர்வரிசையாக்கம் மற்றும் CRISPR – Cas9"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c38b-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "RNA குறுக்கீடு"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c397-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "ஃபாஸ்டா களைக்கொல்லி எதிர்ப்புத் தன்மை"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c391-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "பூச்சிகள் எதிர்ப்புத் தன்மை – Bt பயிர்கள்"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c394-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "RNA குறுக்கீடு"
+        desc: "மறுகூட்டிணைவு செல்களுக்கான சலிக்கை செய்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/143612ff-4ab4-4150-90f5-9a1b0ae71c7d.mp4"
+    - custom:
+        title: "மரபணுமாற்றப்பட்ட பூச்சிகள் எதிர்ப்புத்தன்மை மற்றும். களைக்கொல்லி எதிர்ப்புத்தன்மை கொண்ட தாவரங்கள்"
+        desc: "மரபணு மாற்றப்பட்டத் தாவரங்க"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/79b143a0-44e3-11ef-a612-7b1d987051d5.mp4"
+    - custom:
+        title: "மரபணு மாற்றப்பட்டத் தாவரங்கள் - ஃபிளேவர்சேவர் தக்காளி , பொன்நிற அரிசி"
+        desc: "மரபணு மாற்றப்பட்டத் தாவரங்க"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/19494c90-4355-11ef-b258-9b245bd38f49.mp4"
     - youtube: cBPJJHckoQo
     - youtube: ihwGx1S6kig
     - youtube: 37s7W7XFiis

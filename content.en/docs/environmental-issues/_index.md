@@ -8,6 +8,14 @@ categories:
 summary: "Covers greenhouse effect and global warming, ozone depletion, agroforestry and social forestry, deforestation and afforestation, agrochemical impacts, alien invasive species, IUCN conservation and endemism, carbon sequestration and biochar, rainwater harvesting, waste management, EIA, and GIS."
 references:
   videos:
+    - custom:
+        title: "Agroforestry"
+        desc: "Forestry"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96254110-b7cc-11ef-a453-ffc34e7f049b.mp4"
+    - custom:
+        title: "Environmental Impact Assessment"
+        desc: "Environmental impact assessment"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a689ec90-61f6-11ee-a055-a177d4fb7df5.mp4"
     - youtube: aNWgDJxn1KE
     - youtube: aU6pxSNDPhs
     - youtube: PJdz4gCG6pA

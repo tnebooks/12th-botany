@@ -8,6 +8,70 @@ categories:
 summary: "Covers cellular totipotency, differentiation and dedifferentiation, plant tissue culture laboratory setup and MS medium, callus and protoplast culture, somatic embryogenesis and organogenesis, micropropagation, artificial seeds, cryopreservation, intellectual property rights, and biosafety."
 references:
   videos:
+    - custom:
+        title: "Basic concepts of Tissue Culture"
+        desc: "Basic concepts of plant Tissue culture"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40e650e2-9981-4143-a460-fc98100d4604.mp4"
+    - custom:
+        title: "Laboratory Facilities for Plant Tissue Culture"
+        desc: "Laboratory Facilities for PTC"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c161cf0-ee7a-11ed-85b4-b18f6e000ee5.mp4"
+    - custom:
+        title: "Techniques Involved in Plant Tissue Culture"
+        desc: "Technique Involved in PTC"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c6be81a0-24ad-11ee-a865-b36e9c16fe50.mp4"
+    - custom:
+        title: "Techniques Involved In Plant Tissue Culture Part 2"
+        desc: "Technique Involved in PTC"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee7859c0-5f93-11ee-ac96-09b8f18d198e.mp4"
+    - custom:
+        title: "Organ Culture And Meristem Culture"
+        desc: "Types of Plant tissue cultures"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a7949420-c572-11ee-a3a6-c74e39fa27d7.mp4"
+    - custom:
+        title: "Protoplast Culture"
+        desc: "Types of Plant tissue cultures"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c85093f0-7278-11ee-ac08-6d8dce0670be.mp4"
+    - custom:
+        title: "Secondary metabolites"
+        desc: "Cell Suspension Culture"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c91-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Somatic embryogenesis"
+        desc: "Plant Regeneration Pathway"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f9-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Somoclonal and gametoclonal variations"
+        desc: "Plant Regeneration Pathway"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c94-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Micropropagation of Banana"
+        desc: "Applications of Plant Tissue Culture"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f3-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Artificial seeds"
+        desc: "Applications of Plant Tissue Culture"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3e7-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Germplasm Conservation and Cryopreservation"
+        desc: "Conservation of plant genetic resources"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ac562230-0013-11f0-a525-e511cf6553d7.mp4"
+    - custom:
+        title: "Germplasm conservation"
+        desc: "Conservation of plant genetic resources"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f6-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Cryopreservation"
+        desc: "Conservation of plant genetic resources"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3f0-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Intellectual Property Rights"
+        desc: "Intellectual Property Right (IPR)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61193800-12b4-11ee-88fb-7ddb4a49051c.mp4"
+    - custom:
+        title: "Genetic Engineering Appraisal Committee (GEAC)"
+        desc: "Intellectual Property Right (IPR)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f096e290-12a8-11ee-88fb-7ddb4a49051c.mp4"
     - youtube: eYIpdYAzXiQ
     - youtube: DnMbG4gn8iI
     - youtube: D9XiAcrjwsA
