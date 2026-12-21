@@ -8,6 +8,62 @@ categories:
 summary: "தாவரங்களை வளர்ப்புச் சூழலுக்கு உட்படுத்துதல் மற்றும் வேளாண்மையின் தோற்றம், இயற்கை வேளாண்மை மற்றும் உயிரி உரங்கள், பாரம்பரியப் பயிர்பெருக்க முறைகள் (தாவர அறிமுகம், தேர்வு செய்தல், கலப்புறுத்தல், கலப்பின வீரியம், சடுதிமாற்ற மற்றும் பன்மடியப் பயிர்பெருக்கம்), பசுமைப் புரட்சி, நவீனப் பயிர்பெருக்க நுட்பங்கள் மற்றும் விதைப் பாதுகாப்பு மற்றும் சேமிப்பு ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "பயிர் பெருக்கத்தின் குறிக்கோள்கள் மற்றும் படி நிலைகள்"
+        desc: "பயிர் பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0e8c1400-77f8-11ee-b096-bb5601f65b3a.mp4"
+    - custom:
+        title: "தழை உரமிடல்"
+        desc: "பயிர் பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3ea-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "தாவரம் தேர்வு செய்தல்"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/38650100-7ee8-11ee-85a5-ebbbe3609a19.mp4"
+    - custom:
+        title: "கலப்பின வீரியம்"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/226f58f1-81ff-406b-970f-00a0b6e2fe9e.mp4"
+    - custom:
+        title: "சடுதி மாற்றப் பயிர்பெருக்கம்"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3fc-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "சடுதி மாற்ற பயிர் பெருக்கம் - பகுதி 1"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4aea7a02-a450-4548-ae59-0490b689017c.mp4"
+    - custom:
+        title: "பன்மடிய பயிர் பெருக்கம்"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3ed-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "பன்மடிய பயிர் பெருக்கம்-பகுதி 1"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa80b333-1e51-46e4-bad4-3f61739be27d.mp4"
+    - custom:
+        title: "பன்மடிய பயிர் பெ பெ ருக்கம்-பகுதி 2"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/73361bf6-b02a-4950-9372-bf69356660e2.mp4"
+    - custom:
+        title: "பசுமை புரட்சி"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1bb1c3b1-4297-4e7a-8b85-9e89a308130c.mp4"
+    - custom:
+        title: "பயிர் பெருக்கத்தின் மூலம் நோய் எதிர்க்கும் திறன் கொண்ட தாவரங்களை உருவாக்குதல்"
+        desc: "பாரம்பரிய பயிர் பெருக்க முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc452cc5-8001-4d5d-8f77-08db583c80d7.mp4"
+    - custom:
+        title: "பயிர் பெருக்கத்தின் மூலம் பூச்சி எதிர்க்கும் திறன் கொண்ட தாவரங்களை உருவாக்குதல்"
+        desc: "நவீன தாவர பயிர்பெருக்க தொழில் நுட்பம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/686245c6-3bde-4c34-bf5e-390a54f76785.mp4"
+    - custom:
+        title: "நவீன பயிர் பெருக்க முறைகள்"
+        desc: "நவீன தாவர பயிர்பெருக்க தொழில் நுட்பம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1660c251-054b-4165-8f93-d4d283c9fbb9.mp4"
+    - custom:
+        title: "பாரம்பரிய விதை பாதுகாப்பு முறைகள்"
+        desc: "விதை பாதுகாப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/904730ed-c253-4729-87ad-8afc396429ab.mp4"
     - youtube: -Oo27ytnpKI
     - youtube: NljAnaBzL-E
     - youtube: 4cdGtl0E640

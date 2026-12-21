@@ -8,6 +8,118 @@ categories:
 summary: "Covers traditional fermentation and single-cell protein, recombinant DNA technology, molecular tools (restriction enzymes, DNA ligase, vectors), direct and Agrobacterium-mediated gene transfer, recombinant screening, blotting, CRISPR-Cas9, RNAi, and transgenic GM crops."
 references:
   videos:
+    - custom:
+        title: "Genetic engineering and rDNA Technology"
+        desc: "Advancements in Modern Biotechnology"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4252810-45f4-11ef-9574-71d38ab8a14f.mp4"
+    - custom:
+        title: "Bioreactor (Fermentor)"
+        desc: "Advancements in Modern Biotechnology"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b52-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Applications of fermentation in Industries"
+        desc: "Advancements in Modern Biotechnology"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b4c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Single Cell Protein (SCP)"
+        desc: "Advancements in Modern Biotechnology"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b85-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Vectors"
+        desc: "Tools for Genetic Engineering"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f3862770-bfa1-11ef-9950-753141b1a5c4.mp4"
+    - custom:
+        title: "Vectors"
+        desc: "Tools for Genetic Engineering"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b91-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Types of Vectors"
+        desc: "Tools for Genetic Engineering"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b8e-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Competent Host"
+        desc: "Competent Host (For Transformation with Recombinant DNA"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b7f-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Competent Host"
+        desc: "Competent Host (For Transformation with Recombinant DNA"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e6591115-a29a-4d2a-b6a2-16ba36eb4c04.mp4"
+    - custom:
+        title: "Direct or Vectorless gene transfer method"
+        desc: "Methods of Gene Transfer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e8dd63b0-4445-11ef-84df-4d9fd3e2fd15.mp4"
+    - custom:
+        title: "Indirect or Vector mediated Gene transfer method"
+        desc: "Methods of Gene Transfer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0ba34290-42b4-11ef-9204-8d1c1b42170e.mp4"
+    - custom:
+        title: "Screening for Recombinants"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b73-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Screening for recombinants"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/57225e4a-2cbd-42d8-aef6-4a197a7deae6.mp4"
+    - custom:
+        title: "Genetic Material and Gel Electrophoresis"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b7c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Blotting Techniques"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/17b5f020-4e7e-11ef-bd29-b3cd8a5d616e.mp4"
+    - custom:
+        title: "Nucleic Acid Hybridization Blotting Techniques"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b79-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Blotting Techniques"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659b76-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Bioassay for Target Gene Effect"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c388-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Genome Sequencing and Plant Genome Projects"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e7c456f0-57eb-11ef-b991-dd6a951b0010.mp4"
+    - custom:
+        title: "Genome Sequencing and Plant Genome Projects"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c38e-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Genome editing and CRISPR Cas9"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e7a0010-4b56-11ef-971e-2bfb79d2402b.mp4"
+    - custom:
+        title: "Genome editing and CRISPR - Cas9"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c38b-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "RNA Interference (RNAi)"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c397-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Herbicide Tolerant � Basta"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c391-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Insect resistance - Bt Crops"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c394-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "RNA interference"
+        desc: "Screening for Recombinant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/143612ff-4ab4-4150-90f5-9a1b0ae71c7d.mp4"
+    - custom:
+        title: "Genetically Modified Insect resistant and Herbicide Tolerant crops"
+        desc: "Transgenic Plants / Genetically Modified Crops (Gm Crops)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/79b143a0-44e3-11ef-a612-7b1d987051d5.mp4"
+    - custom:
+        title: "Genetically Modified Plants- Flavr Savr Tomato, Golden rice"
+        desc: "Transgenic Plants / Genetically Modified Crops (Gm Crops)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/19494c90-4355-11ef-b258-9b245bd38f49.mp4"
     - youtube: CDw4WPng2iE
     - youtube: DIM38NlkWEo
     - youtube: ELz3MIjZpgA

@@ -8,6 +8,74 @@ categories:
 summary: "சூழ்நிலையியல் படிநிலைகள், புவிவாழிடம் மற்றும் செயல்வாழிடம், காலநிலை, மண், நிலப்பரப்பு மற்றும் உயிரி காரணிகள், நீர்வாழ், வறண்ட நில, வளநில, தொற்று மற்றும் உவர்நிலத் தாவரங்களின் தக அமைவுகள், மற்றும் கனி மற்றும் விதைப் பரவுதல் முறைகள் ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "சூழ்நிலையியல்"
+        desc: "சூழ்நிலையியல் அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e24ae93da26646ab958481c574a44556.mp4"
+    - custom:
+        title: "சூழ்நிலையியல் வரையறை"
+        desc: "சூழ்நிலையியல் அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912442330_V1_1080.mp4"
+    - custom:
+        title: "ஒளி மற்றும் வெப்பநிலை"
+        desc: "சூழ்நிலையியல் காரணிகள்::கால நிலை காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4b3d5540-fbb0-11ed-b1f5-27e542120322.mp4"
+    - custom:
+        title: "நீர்"
+        desc: "சூழ்நிலையியல் காரணிகள்::கால நிலை காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c929171aaa5247a0b9bf2b6212bdd1a8.mp4"
+    - custom:
+        title: "Water"
+        desc: "சூழ்நிலையியல் காரணிகள்::கால நிலை காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912552344_V1_1080.mp4"
+    - custom:
+        title: "காற்று"
+        desc: "சூழ்நிலையியல் காரணிகள்::கால நிலை காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/320e149fe4b74b75b16328edc3e2fb6b.mp4"
+    - custom:
+        title: "Ecology - Wind"
+        desc: "சூழ்நிலையியல் காரணிகள்::கால நிலை காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912552346_V1_1080.mp4"
+    - custom:
+        title: "தீ"
+        desc: "சூழ்நிலையியல் காரணிகள்::கால நிலை காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e149bc40-8923-11ed-9d7d-a5b58f4f7a3a.mp4"
+    - custom:
+        title: "மண்"
+        desc: "சூழ்நிலையியல் காரணிகள்:: மண் காரணிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4adba640-6710-11ed-b7b5-f724a7f15f2d.mp4"
+    - custom:
+        title: "ஒருங்குயிரி நிலை"
+        desc: "சூழ்நிலையியல் காரணிகள்::உயிரி காரணிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/731cc9b0-f980-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "நேர்மறை மற்றும் எதிர்மறை இடைச்செயல்கள்"
+        desc: "சூழ்நிலையியல் காரணிகள்::உயிரி காரணிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ab5fa7e0-e78a-11ee-90a6-1da8db9eb618.mp4"
+    - custom:
+        title: "நீர்வாழ் மற்றும் வறண்ட நிலத்தாவரங்களின் தக அமைவுகள்"
+        desc: "சூழ்நிலையியல் தக அமைவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7b8de030-76e4-11ed-bc3e-cd8b1117f6de.mp4"
+    - custom:
+        title: "Variation of Molar Conductivity with Concentration"
+        desc: "சூழ்நிலையியல் தக அமைவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3334a570-76e5-11ed-bc3e-cd8b1117f6de.mp4"
+    - custom:
+        title: "வளநிலத்தாவரங்கள் மற்றும் தொற்றுத்தாவரங்களின் சூழ்நிலையியல் தக அமைவுகள்"
+        desc: "சூழ்நிலையியல் தக அமைவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e10efb90-8ebe-11ee-83c3-ff329b568f54.mp4"
+    - custom:
+        title: "உள்ளமைப்பில் தக அமைவுகள் மற்றும் வாழ்வியல் தக அமைவுகள்"
+        desc: "சூழ்நிலையியல் தக அமைவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/43297980-a30c-11ed-a069-2ba2310537a7.mp4"
+    - custom:
+        title: "கனிகள் மற்றும் விதை பரவுதல் - காற்று மற்றும் நீர்"
+        desc: "கனிகள் மற்றும் விதை பரவுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf665d50-ac63-11ed-8ab4-e9149a9b7608.mp4"
+    - custom:
+        title: "கனிகள் மற்றும் விதை பரவுதல் - விலங்குகள் மற்றும் வெடித்தல் வழிமுறை"
+        desc: "கனிகள் மற்றும் விதை பரவுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/41b5c150-b38b-11ed-b6ea-49e6d0ba152e.mp4"
     - youtube: PSz-p4bTv6U
     - youtube: JjT8QN4drCI
     - youtube: u-6vn8l3BXE

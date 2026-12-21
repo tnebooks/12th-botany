@@ -9,6 +9,86 @@ categories:
 summary: "பாரம்பரியம் மற்றும் வேறுபாடுகள், மெண்டலின் பாரம்பரிய விதிகள், ஒருபண்பு மற்றும் இருபண்புக் கலப்பு, சோதனை மற்றும் பிற்கலப்பு, மரபணு இடைச்செயல்கள் (முழுமையற்ற ஓங்குத்தன்மை, இணை ஓங்குத்தன்மை, மறைத்தல்), பல்மரபணு பாரம்பரியம், சைட்டோபிளாச பாரம்பரியம் மற்றும் முன்னோர் பண்பு மீட்சி ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "திசு வளர்ப்பு முறை ஒரு அறிமுகம்"
+        desc: "மரபியல் தொடர்பான அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c8e-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "வேறுபாடுகள்"
+        desc: "பாரம்பரியம் வேறுபாடு அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c8b-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "கிரிகோர் ஜோகான் மெண்டல் மரபியலின் தந்தை"
+        desc: "மெண் டலியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bc9a-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "மெண்டலின் வெற்றிக்கான காரணங்கள்"
+        desc: "மெண் டலியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bc97-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "மெண்டலின் ஆய்வு முறை - தோட்டப் பட்டாணி"
+        desc: "மெண் டலியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c138ff0-e6ad-11ed-ad60-49601203791f.mp4"
+    - custom:
+        title: "மெண்டலின் வெள்ளை மலர்கள் - மரபியல் புதிருக்கான விடை"
+        desc: "மெண் டலியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da539c97-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மெண்டலியத்துடன் தொடர்புடைய கலைச்சொற்கள்"
+        desc: "மெண் டலியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bca0-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "மெண்டலின் பாரம்பரியம் சார்ந்த விதிகள்"
+        desc: "மெண் டலியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bc9d-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "ஒரு பண்புக் கலப்பு மற்றும் சோதனைக் கலப்பு"
+        desc: "ஒரு பண்பு கலப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/854e1430-e504-11ed-820f-a183c4080d02.mp4"
+    - custom:
+        title: "இரு பண்புக்கலப்பு செயல்பாடு"
+        desc: "ஒரு பண்பு கலப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c57-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "உருண்டை மற்றும் சுருங்கிய பட்டாணி விதைகளுக்கான மூலக்கூறு அடிப்படையிலான"
+        desc: "ஒரு பண்பு கலப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c72-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "இரு பண்பு சோதனைக் கலப்பு"
+        desc: "ஒரு பண்பு கலப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c69-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "இணை ஓங்குத்தன்மை மற்றும் முழுமையற்ற ஓங்குத்தன்மை"
+        desc: "மரபணுக்குள்ளே நிகழும் இடைச் செயல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/22b4d250-11e6-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "கொல்லி மரபணுக்கள்"
+        desc: "மரபணுக்குள்ளே நிகழும் இடைச் செயல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c6f-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "கொல்லி மரபணுக்கள்"
+        desc: "மரபணுக்குள்ளே நிகழும் இடைச் செயல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b8da706-da11-468a-a95f-07533070d642.mp4"
+    - custom:
+        title: "பல்பண்புக்கூறு தன்மை"
+        desc: "மரபணுக்குள்ளே நிகழும் இடைச் செயல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31950c84-f784-11ef-8c9f-ff239a235b97.mp4"
+    - custom:
+        title: "மரபணுக்களுக்கிடையே அல்லது அல்லீல்கள் அல்லாதவற்றிற்கு இடையே நிகழும் இடைச்செயல்கள்"
+        desc: "மரபணுக்களுக்கிடை நிகழும் இடைச் செயல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/237f9cf0-241e-11f0-95a1-cdfdfab599ba.mp4"
+    - custom:
+        title: "மரபணுக்களுக்கிடையே அல்லது அல்லீல்கள் அல்லாதவற்றிற்கு இடையே நிகழும் இடைச்செயல்கள் (பகுதி-2)"
+        desc: "மரபணுக்களுக்கிடை நிகழும் இடைச் செயல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5bdffe80-25b5-11f0-ad05-ebf5f0d59dde.mp4"
+    - custom:
+        title: "பல்காரணியப் பாரம்பரியம்"
+        desc: "பல் காரணி பாரம்பரியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb85bc50-dec6-11ed-959e-67596098650c.mp4"
+    - custom:
+        title: "குரோமோசோம் தவிர்த்த பாரம்பரியம்"
+        desc: "குரோமோசோம் தவிர்த்த பாரம்பரியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c66d98d0-e6af-11ed-ad60-49601203791f.mp4"
     - youtube: cj2n5hFi-yY
     - youtube: GnQPuiRC-Nc
     - youtube: 7Tp2RnNK2ac

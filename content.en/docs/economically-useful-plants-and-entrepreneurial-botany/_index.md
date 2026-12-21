@@ -6,6 +6,46 @@ categories:
 summary: "Covers economically important food plants (cereals, millets, pulses, vegetables, fruits, nuts, sugars, oil seeds, beverages), spices, fibres, timber, latex, pulpwood, dyes, cosmetics, traditional medical systems (Siddha, Ayurveda) and medicinal plants, and entrepreneurial botany (mushroom cultivation, SCP, seaweed liquid fertilizer, organic farming, terrarium)."
 references:
   videos:
+    - custom:
+        title: "Beverages"
+        desc: "Food Plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4d121b30-bf82-11ee-a04b-932edc71f362.mp4"
+    - custom:
+        title: "Fibres"
+        desc: "Fibres"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1157c710-5fa2-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "Timber"
+        desc: "Timber"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36895a6a-2d8a-41f8-8395-94ff34071ac5.mp4"
+    - custom:
+        title: "Rubber - part 1"
+        desc: "Latex"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/df1cd1da-002e-493a-be80-7d6c9560139b.mp4"
+    - custom:
+        title: "Wood pulp"
+        desc: "Wood pulp"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/55a0594c-0899-4582-8c93-606921f16b02.mp4"
+    - custom:
+        title: "Dyes and Cosmetics"
+        desc: "Dyes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ec09c080-e205-11ee-8a45-8bc3fd85597d.mp4"
+    - custom:
+        title: "TRADITIONAL SYSTEMS OF MEDICINES"
+        desc: "Traditional systems of medicine"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b86c4e9-2a75-44e7-a9dd-07016c1c33d5.mp4"
+    - custom:
+        title: "Medicinal Plants"
+        desc: "Medicinal plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c7714bd0-e6c9-11ee-b809-fb9798ea3950.mp4"
+    - custom:
+        title: "Mushroom Culture, Single Cell Protein Production, Seaweed Liquid Fertilizer"
+        desc: "Entrepreneurial botany"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d4141a0-5945-11ee-af73-b5d1c6290e85.mp4"
+    - custom:
+        title: "Cultivation of Aromatic and Medicinal Plants"
+        desc: "Entrepreneurial botany"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da6b1580-8ac7-11ee-ba0d-41d66e57a904.mp4"
     - youtube: eLt9itd3KhA
     - youtube: IcCBeevDA7I
     - youtube: QpkKW45cHaA
