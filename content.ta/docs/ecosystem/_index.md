@@ -1,10 +1,119 @@
 ---
 title: "சூழல்மண்டலம்"
 weight: 7
+tags:
+    - mid-term-2
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 7 content from the Tamil Nadu Class 12 Botany textbook."
+  - ecosystem
+summary: "சூழல்மண்டலத்தின் அமைப்பு மற்றும் உயிர், உயிரற்ற கூறுகள், PAR மற்றும் உற்பத்தித்திறன், ஊட்டமட்டங்கள், ஆற்றல் ஓட்டம், உணவுச்சங்கிலி மற்றும் உணவு வலை, சூழியல் பிரமிட்கள், சிதைத்தல், கார்பன் மற்றும் பாஸ்பரஸ் உயிரி புவி வேதிச்சுழற்சிகள், சூழல்மண்டல சேவைகள் மற்றும் தாவர வழிமுறை வளர்ச்சி ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "சூழல்மண்டலத்தின் அறிமுகமும் அதனின் அமைப்பும்"
+        desc: "சூழல் மண்டலத்தின் அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31558970-f9f0-11ed-8978-edf8d7791433.mp4"
+    - custom:
+        title: "ஒளிச் செயற்கை சார் செயலூக்க கதிர்வீச்சு மற்றும் சூழல் மண்டலத்தின் உற்பத்தித்திறன்"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96cc52c0-26f5-11ee-9f8d-4793b8bc2f6b.mp4"
+    - custom:
+        title: "உணவுச்சங்கிலி மற்றும் உணவு வலை"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8918130-5f9e-11ee-b840-d39b85af1106.mp4"
+    - custom:
+        title: "சூழியல் பிரமிட்கள்"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6ff9c90-e862-11ee-b35d-4b47195607b5.mp4"
+    - custom:
+        title: "உயிரி புவிவேதிச்சுழற்சி - கார்பன் சுழற்சி"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b2f8114e-ef1d-4561-85ff-48d2d5cb2161.mp4"
+    - custom:
+        title: "பாஸ்பரஸ் சுழற்சி"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/91e744ef-4bf3-4bc4-a1be-b14814575442.mp4"
+    - custom:
+        title: "உயிரி புவி வேதிச்சுழற்சி (ஊட்டங்களின் சுழற்சி) - பாஸ்பரஸ் சுழற்சி"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5097e82b-c65e-4c75-ba9c-a7573f2d0eae.mp4"
+    - custom:
+        title: "உயிரி புவி வேதிச்சுழற்சி - நைட்ரஜன் சுழற்சி"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/86b10cf4-7cf3-4f09-b009-e4ed1bfd507c.mp4"
+    - custom:
+        title: "சூழல்மண்டலத்தின் வைககள்"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/347d13ab-baa6-4909-9ef9-684b9ad621a2.mp4"
+    - custom:
+        title: "சூழல்மண்டலத்தின் சேவைகள்"
+        desc: "சூழல் மண்டலத்தின் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/76bb9b30-009c-11f0-85ac-e333bb11592c.mp4"
+    - custom:
+        title: "தாவர வழிமுறை வளர்ச்சி"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a6dc3258-d7f5-4a65-8b9f-bba428b52836.mp4"
+    - custom:
+        title: "தாவர வழிமுறை வளர்ச்சி & சூழலியல் வழிமுறை வளர்ச்சியின் பண்புகள்"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb584919-52fc-42d8-95eb-583dc6b1eba4.mp4"
+    - custom:
+        title: "வழிமுறை வளர்ச்சியின் வகைகள்"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3470efc3-29b9-4537-adc8-ae33bd56fff1.mp4"
+    - custom:
+        title: "வழிமுறை வளர்ச்சியின் வகைகள்"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/acacf1c1-1e7c-419a-b30f-b296ecf9a5f9.mp4"
+    - custom:
+        title: "வழிமுறை வளர்ச்சியின் செயல்முறைகள்"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4de10fc8-c48d-4abd-8c64-fef3e8484841.mp4"
+    - custom:
+        title: "வழிமுறை வளர்ச்சியின் செயல்முறைகள்"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/342a3c67-68d8-4c13-89c0-9797e46b2894.mp4"
+    - custom:
+        title: "தாவர வழிமுறை வளர்ச்சியின் வகைப்பாடு"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4419c173-fb56-4628-9ac0-9b915d8d5b92.mp4"
+    - custom:
+        title: "வழிமுைற வளர்ச்சியின் முக்கியத்துவம்"
+        desc: "தாவர வழிமுறை வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/969b2aec-ca26-4ca8-9d5e-2e06d2428ccc.mp4"
+    - custom:
+        title: "தாவரத்தொகுப்பு"
+        desc: "தாவரத் தொகுப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f5c08382-b94f-4da2-acd8-82184b2f96aa.mp4"
+    - custom:
+        title: "தாவரத் தொகுப்புகளின் வகைகள் - புல்வெளி, கரையோரம் வாழும், நீர் மற்றும் நீர்நில வாழ்த் தாவரத்தொகுப்பு"
+        desc: "தாவரத் தொகுப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e646a4e3-7956-4505-8787-780ae6cc90dc.mp4"
+    - youtube: JypS6lI_ptM
+    - youtube: ytmvItVn3Js
+    - youtube: TmHwFJGB10Q
+    - youtube: mqkHyonzKc0
+  links:
+    - "[வழிமுறை வளர்ச்சி ஊடாடும் உருவகப்படுத்துதல் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/succession_interactive.html)"
+    - "[கார்பன் குவெஸ்ட்: கார்பன் சுழற்சி விளையாட்டு - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/carbonquest-page.html)"
+    - "[தாவரம் மற்றும் நத்தை சூழல்மண்டலம் மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:8b24504e:lx_simulation:1)"
+    - "[மக்கள் தொகை இயக்கவியல் மற்றும் உணவுச்சங்கிலி உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/population-dynamics)"
+    - "[மக்கள் தொகை சூழலியல் மெய்நிகர் ஆய்வகம் I - Virtual Labs](https://pev-au.vlabs.ac.in/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 46: Ecosystems"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/46-introduction"
+    - b2:
+        title: "General Ecology — Chapter 18: Ecological Succession"
+        authors:
+          - "Tara Jo Holmberg"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Courses/CT_State_Northwestern/General_Ecology_Ecology/Chapter_18%3A_Ecological_Succession"
 ---
 
 # பாடம் 7: சூழல்மண்டலம்

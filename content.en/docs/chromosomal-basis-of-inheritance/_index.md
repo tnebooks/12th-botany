@@ -1,10 +1,143 @@
 ---
 title: "Chromosomal Basis of Inheritance"
 weight: 3
+tags:
+    - quarterly
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 3 content from the Tamil Nadu Class 12 Botany textbook."
+  - chromosomal-basis-of-inheritance
+summary: "Covers the chromosomal theory of inheritance, linkage and crossing over, genetic mapping, multiple alleles and self-sterility in Nicotiana, gene and chromosomal mutations, eukaryotic DNA replication, transcription, RNA splicing and editing, translation, and transposable elements."
+references:
+  videos:
+    - custom:
+        title: "Chromosomal Basis of Inheritance"
+        desc: "Chromosomal Theory of Inheritance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74bec76c09964909aaf6d7a4f4cd0c6e.mp4"
+    - custom:
+        title: "Linkage"
+        desc: "Linkage"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/583ab1a50d274c3094e11f9c62763b9b.mp4"
+    - custom:
+        title: "Coupling and Repulsion theory"
+        desc: "Linkage"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4f0bebe0-33a0-11ef-8d3b-6f0bfd0b0634.mp4"
+    - custom:
+        title: "Linkage Types"
+        desc: "crossing over"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1bb0b1e6046c45c9a96094cb90565a10.mp4"
+    - custom:
+        title: "Crossing over"
+        desc: "crossing over"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c127482f89b24d57bb298fdeeb7459d9.mp4"
+    - custom:
+        title: "GENETIC MAPPING"
+        desc: "crossing over"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaae-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Multiple alleles"
+        desc: "Multiple Alleles"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657449-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Self sterility in Nicotiana"
+        desc: "Multiple Alleles"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65744c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Sex determination in maize"
+        desc: "Multiple Alleles"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8d0c8867-fb57-4040-9f3c-853ab80aba94.mp4"
+    - custom:
+        title: "Mutation-Gene Mutation"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14145b70-b6e1-11ef-b851-9da6ba4b1943.mp4"
+    - custom:
+        title: "Mutation-Chromosomal mutation Part-2"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7cbe040-9a8e-11ef-9ac2-3fa49cbe976d.mp4"
+    - custom:
+        title: "Mutation-Chromosomal mutation part-1"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d464070-2a7e-11f0-88ba-5f7791f2d868.mp4"
+    - custom:
+        title: "Chromosomal Mutation"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65743d-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "ANEUPLOIDY"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/882c1a63-a4e6-4fb9-9a1a-1f91ec4b5431.mp4"
+    - custom:
+        title: "Euploidy"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d1b-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "AUTOPOLYPLOIDY"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaa8-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "ALLOPOLYPLOIDY"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaa2-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Aneuploidy Hands on activity"
+        desc: "MUTATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51ca1d82-0c55-4b34-b5f9-74ed77432276.mp4"
+    - custom:
+        title: "Experimental Evidence of DNA replication- Taylor's Experiment"
+        desc: "DNA Metabolism in plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96dbc550-b3e6-11ef-ae02-574e9b95a48b.mp4"
+    - custom:
+        title: "Transcription In Plants-1"
+        desc: "Protein synthesis in plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6c45b3b0-f1c6-11ee-80a2-9544ae32e796.mp4"
+    - custom:
+        title: "Transcription in Plants-2"
+        desc: "Protein synthesis in plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6792090-eaa9-11ee-b660-d540fe0964c2.mp4"
+    - custom:
+        title: "POST TRANSCRIPTIONAL MODIFICATIONS"
+        desc: "Protein synthesis in plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/89d9a8b0-1371-11ef-95a9-ff1536b132cc.mp4"
+    - custom:
+        title: "Translation-1"
+        desc: "Protein synthesis in plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1dd1a3e0-e78c-11ee-aa23-e3914d8f7c0b.mp4"
+    - custom:
+        title: "Translation-2"
+        desc: "Protein synthesis in plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/695f4a80-f414-11ee-8dac-631dc98cad9e.mp4"
+    - custom:
+        title: "ALTERNATIVE SPLICING IN PLANTS"
+        desc: "Protein synthesis in plants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaa5-1405-11f0-abbe-93d158bec7a9.mp4"
+    - youtube: cu2PLKWucno
+    - youtube: wrtLyLwt51o
+    - youtube: vl6Vlf2thvI
+    - youtube: oefAI2x2CQM
+  links:
+    - "[Snurfle Meiosis & Genetics (Crossing Over & Linkage) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[DNA Replication Interactive - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/replicationinteractivepage.html)"
+    - "[Protein Synthesis Race - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/protsynthracehtml5page.html)"
+    - "[Transcribe and Translate a Gene - Learn.Genetics](https://learn.genetics.utah.edu/content/basics/txtl/)"
+    - "[Modeling Transcription Simulation - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:2c351f10:lx_simulation:1)"
+    - "[Modeling Translation Simulation - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:38263465:lx_simulation:1)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 13: Modern Understandings of Inheritance"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/13-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 15: Genes and Proteins"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/15-introduction"
 ---
 
 # Chapter 3: Chromosomal Basis of Inheritance

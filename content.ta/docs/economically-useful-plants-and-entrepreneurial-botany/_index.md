@@ -2,9 +2,77 @@
 title: "பொருளாதாரப் பயனுள்ள தாவரங்களும் தொழில்முனைவுத் தாவரவியலும்"
 weight: 10
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 10 content from the Tamil Nadu Class 12 Botany textbook."
+  - economically-useful-plants-and-entrepreneurial-botany
+summary: "பொருளாதாரப் பயனுள்ள உணவுத் தாவரங்கள் (தானியங்கள், சிறுதானியங்கள், பருப்புகள், காய்கறிகள், பழங்கள், எண்ணெய் வித்துக்கள், பானங்கள்), நறுமணப்பொருட்கள், நார்கள், மரக்கட்டை, மரப்பால், சாயங்கள், அழகுசாதனங்கள், பாரம்பரிய மருத்துவ முறைகள் (சித்தா, ஆயுர்வேதம்) மற்றும் மூலிகைத் தாவரங்கள், மற்றும் தொழில்முனைவுத் தாவரவியல் (காளான் வளர்ப்பு, தனிச்செல் புரதம், கடற்பாசி திரவ உரம், இயற்கை வேளாண்மை, டெர்ரேரியம்) ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "பானங்கள்"
+        desc: "உணவுத் தாவரங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4d121b30-bf82-11ee-a04b-932edc71f362.mp4"
+    - custom:
+        title: "நார்கள்"
+        desc: "நார்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1157c710-5fa2-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "மரக்கட்டை"
+        desc: "மரக்கட்டை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36895a6a-2d8a-41f8-8395-94ff34071ac5.mp4"
+    - custom:
+        title: "இரப்பர் - பகுதி 1"
+        desc: "மரப்பால்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/df1cd1da-002e-493a-be80-7d6c9560139b.mp4"
+    - custom:
+        title: "மரக்கூழ்"
+        desc: "மரக்கூழ்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/55a0594c-0899-4582-8c93-606921f16b02.mp4"
+    - custom:
+        title: "சாயங்கள் மற்றும் ஒப்பனைப் பொருட்கள்"
+        desc: "சாயங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ec09c080-e205-11ee-8a45-8bc3fd85597d.mp4"
+    - custom:
+        title: "பாரம்பரிய மருத்துவ முறைகள்"
+        desc: "பாரம்பரிய மருத்துவ முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b86c4e9-2a75-44e7-a9dd-07016c1c33d5.mp4"
+    - custom:
+        title: "மூலிகைத் தாவரங்கள்"
+        desc: "மூலிகைத் தாவரங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c7714bd0-e6c9-11ee-b809-fb9798ea3950.mp4"
+    - custom:
+        title: "காளான் வளர்ப்பு ஒற்றைச்செல் புரத (SCP) உற்பத்தி மற்றும் திரவக் கடற்களை உரம்"
+        desc: "தொழில் முனைவுத் தாவரவியல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d4141a0-5945-11ee-af73-b5d1c6290e85.mp4"
+    - custom:
+        title: "மூலிகை மற்றும் நறுமணச் செடிகளை பயிரிடுதல்"
+        desc: "தொழில் முனைவுத் தாவரவியல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da6b1580-8ac7-11ee-ba0d-41d66e57a904.mp4"
+    - youtube: Ei87QbCJqfo
+    - youtube: ta7xYdCe__I
+    - youtube: _WYKSVObTFU
+    - youtube: bvIr1RNMO1M
+  links:
+    - "[ஒளிச்சேர்க்கை ஊடாடும் உருவகப்படுத்துதல் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/PhotoRespgames/photointeractivehtml5page.html)"
+    - "[ஒளிச்சேர்க்கை மற்றும் சுவாசம் விளையாட்டு - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/PhotoRespgames/photoresphtml5page.html)"
+    - "[சூரியகாந்தி வளர்ச்சி ஆய்வகம் (மண் ஊட்டச்சத்து மற்றும் சாகுபடி) - Virtual Science Teachers](https://virtualscienceteachers.org/plant-growth-simulation/)"
+    - "[நைட்ரஜன் சுழற்சி மற்றும் மண் வளம் ஊடாடும் பயிற்சி - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/ecology.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 30: Seed Plants"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/30-introduction"
+    - b2:
+        title: "Botany — Section 2.3.1: Introduction to Fungi & Mushrooms"
+        authors:
+          - "Melissa Ha"
+          - "Maria Morrow"
+          - "Kammy Algiers"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/02%3A_Biodiversity_(Organismal_Groups)/2.03%3A_Fungi/2.3.01%3A_Introduction_to_Fungi"
 ---
 
 # பாடம் 10: பொருளாதாரப் பயனுள்ள தாவரங்களும் தொழில்முனைவுத் தாவரவியலும்

@@ -1,10 +1,49 @@
 ---
 title: "சுற்றுச்சூழல் பிரச்சினைகள்"
 weight: 8
+tags:
+    - mid-term-2
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 8 content from the Tamil Nadu Class 12 Botany textbook."
+  - environmental-issues
+summary: "பசுமை இல்ல விளைவு மற்றும் புவி வெப்பமடைதல், ஓசோன் படலச் சிதைவு, வேளாண் மற்றும் சமூகக் காடுகள், காடழிப்பு மற்றும் காடு வளர்ப்பு, வேளாண் வேதிப்பொருட்களின் விளைவுகள், அயல்நாட்டு ஆக்கிரமிப்புத் தாவரங்கள், IUCN பாதுகாப்பு மற்றும் உள்நாட்டுத் தாவரங்கள், கார்பன் சேகரிப்பு, மழைநீர் சேகரிப்பு, கழிவு மேலாண்மை, EIA மற்றும் GIS ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "வேளாண் காடுகள்"
+        desc: "வனவியல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96254110-b7cc-11ef-a453-ffc34e7f049b.mp4"
+    - custom:
+        title: "சுற்றுசூழல் தாக்கமதிப்பீடு"
+        desc: "சுற்றுசூழல் தாக்கமதிப்பீடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a689ec90-61f6-11ee-a055-a177d4fb7df5.mp4"
+    - youtube: cO1iwFE_ENM
+    - youtube: gEI87PVz4MM
+    - youtube: oFMBnWcpg5o
+    - youtube: AQdN9G9jw0E
+  links:
+    - "[பசுமை இல்ல விளைவு ஊடாடும் உருவகப்படுத்துதல் - PhET](https://phet.colorado.edu/sims/html/greenhouse-effect/1.1.1/xhtml/greenhouse-effect_all.xhtml)"
+    - "[பசுமை இல்ல விளைவு ஊடாடும் விளையாட்டு - BioMan Biology](https://www.biomanbio.com/HTML5GamesandLabs/EcoGames/greenhouse-effect-page.html)"
+    - "[உயிரித்திரள் குவிப்பு மற்றும் உயிரிப்பெருக்கம் உருவகப்படுத்துதல் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/biomaghtml5page.html)"
+    - "[பல்லுயிர்ப் பெருக்கம் மற்றும் சிம்ப்சன் குறியீடு உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/biodiversity)"
+    - "[மக்கள் தொகை வளர்ச்சி மற்றும் தாங்கும் திறன் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:a055e607:lx_simulation:1)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 47: Conservation Biology and Biodiversity"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/47-introduction"
+    - b2:
+        title: "Botany — Chapter 5: Ecology and Conservation"
+        authors:
+          - "Melissa Ha"
+          - "Maria Morrow"
+          - "Kammy Algiers"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/05%3A_Ecology_and_Conservation"
 ---
 
 # பாடம் 8: சுற்றுச்சூழல் பிரச்சினைகள்

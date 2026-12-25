@@ -1,10 +1,120 @@
 ---
 title: "தாவரங்களில் பாலிலா இனப்பெருக்கம் மற்றும் பாலினப்பெருக்கம்"
 weight: 1
+tags:
+    - mid-term-1
+    - quarterly
 categories:
-  - science
-  - botany
-summary: "தமிழ்நாடு 12ஆம் வகுப்பு தாவரவியல் பாடநூல் பாடம் 1."
+  - asexual-and-sexual-reproduction-in-plants
+summary: "தாவரங்களில் பாலிலா இனப்பெருக்கம் மற்றும் தழைவழிப் பெருக்க முறைகள், மலரின் அமைப்பு, நுண்வித்துருவாக்கம், பெருவித்துருவாக்கம், மகரந்தச்சேர்க்கை, இரட்டைக் கருவுறுதல், கருவூண் மற்றும் கரு வளர்ச்சி, விதையின் அமைப்பு, கருவுறா இனப்பெருக்கம், பல்கருநிலை மற்றும் கருவுறாக்கனி உருவாக்கம் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "வேர், தண்டு மற்றும் இலைகளில் தழைவழி இனப்பெருக்கம்"
+        desc: "தழைவழி பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5da4b1a0-fac1-11ed-8a5f-950b035dec29.mp4"
+    - custom:
+        title: "செயற்கை முறைகள் - போத்துகள் மற்றும் ஒட்டுதல்"
+        desc: "தழைவழி பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ee4f0e0-f0c3-11ed-87e2-e13a4750c2bf.mp4"
+    - custom:
+        title: "பதியம் போடுதல் மற்றும் பாரம்பரிய முறைகளின் நிறைகள் மற்றும் குறைகள்"
+        desc: "பாலினப்பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ce8153b0-ffbc-11ed-ad07-cf3cfad81187.mp4"
+    - custom:
+        title: "கேமீட்களின் இணைவு வகைகள்"
+        desc: "பாலினப்பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa460fd0-8463-4e45-83e7-9c9dcf0f3a60.mp4"
+    - custom:
+        title: "ஆண் கேமீட்டகத் தாவரத்தின் வளர்ச்சி"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/391ef940-ff93-11ed-8075-3f107145212c.mp4"
+    - custom:
+        title: "ஆண் இனப்பெருக்க பகுதி: மகரந்தத்தாள் வட்டம் - பகுதி 1"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a4f7470-d7cd-11ee-91da-23164bcc276b.mp4"
+    - custom:
+        title: "நுண்வித்துருவாக்கம்"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ecac2c0-3de9-11ef-8f5c-ed13ea380adc.mp4"
+    - custom:
+        title: "ஆண் இனப்பெருக்க பகுதி: மகரந்தத்தாள் வட்டம் - பகுதி 2"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0ed7f80-125e-11ee-9d0c-73f48b7f1d19.mp4"
+    - custom:
+        title: "சூலின் வகைகள்"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/141908a0-f0c2-11ed-8f02-ddba63d28a06.mp4"
+    - custom:
+        title: "பெருவித்துருவாக்கம்"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13af3f00-2b1e-11ef-9f3e-a16291c90482.mp4"
+    - custom:
+        title: "தன் மகரந்தச் சேர்க்கை"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3c0-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மகரந்தச் சேர்க்கை முகவர்கள் காற்று மகரந்தச் சேர்க்கை"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3bd-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மக்காச்சோளத்தில் மகரந்தச் சேர்க்கை"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3d8-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "நீர் மகரந்தச் சேர்க்கை"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3d5-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மகரந்தச் சேர்க்கை"
+        desc: "கருவுறுதலுக்கு முந்தைய அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3db-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "கருவுறுதலின் நிகழ்வுகள்"
+        desc: "கருவுறுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9835fda0-ddf3-11ed-8b1e-c1f3070ffdec.mp4"
+    - custom:
+        title: "கருவூண்திசு மற்றும் அதன் வகைகள்"
+        desc: "கருவுறுதலுக்குப் பின்னுள்ள அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c4c2bf0-2327-11ef-af80-29f53adc8888.mp4"
+    - custom:
+        title: "இருவிதையிலை விதை மற்றும் ஒருவிதையிலை விதை"
+        desc: "கருவுறுதலுக்குப் பின்னுள்ள அமைப்புகள் மற்றும் நிகழ்வுகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d1963e0-1dcb-11ef-a402-5f28f6f0f3f1.mp4"
+    - custom:
+        title: "கருவுறா இனப்பெருக்கம்"
+        desc: "கருவுறா இனப்பெருக்கம் (Apomixis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/af32eaa0-3d37-11ef-819d-915805f74b7c.mp4"
+    - custom:
+        title: "கருவுறாக் கனியாதல் மற்றும் அதன் முக்கியத்துவம்"
+        desc: "கருவுறாக்கனிகள் (Parthenocarpy)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f633ef20-ddf8-11ed-8b1e-c1f3070ffdec.mp4"
+    - youtube: 7FYKxWhCX1Q
+    - youtube: DG8Pr0UaIEg
+    - youtube: 9wUjotFibcY
+    - youtube: o7Bjbz9TYm0
+  links:
+    - "[தாவர பாகங்கள் மற்றும் அமைப்பு மெய்நிகர் ஆய்வகம் - LabXchange](https://www.labxchange.org/activities/parts-of-a-plant/lb:LabXchange:ba50239a:lx_simulation:1)"
+    - "[தாவர இனப்பெருக்க உத்திகள் விளையாட்டு - Legends of Learning](https://www.free-learning-games.com/en/game/1329)"
+    - "[விதைப் பரவுதல் மற்றும் முளைத்தல் ஆய்வு - Concord Consortium](https://staff.concord.org/~btinker/GL/web/seeds/english/intro_seeds_s.htm)"
+    - "[பழம் பழுத்தல் மற்றும் எத்திலீன் உருவகப்படுத்துதல் - Biology Simulations](https://www.biologysimulations.com/post/one-bad-apple-and-ethylene)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 32: Plant Reproduction"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/32-introduction"
+    - b2:
+        title: "Botany in Hawaiʻi — Section 5.2: Plant Reproduction: Pollination and Fertilization"
+        authors:
+          - "Daniela Dutra Elliott"
+          - "Paula Mejia Velasquez"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/Botany_in_Hawaii_(Daniela_Dutra_Elliott_and_Paula_Mejia_Velasquez)/05%3A_Flowers_fruits_and_seeds/5.02%3A_Plant_reproduction-_pollination_and_fertilization"
 ---
 
 # பாடம் 1: தாவரங்களில் பாலிலா இனப்பெருக்கம் மற்றும் பாலினப்பெருக்கம்

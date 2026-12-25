@@ -1,10 +1,97 @@
 ---
 title: "Plant Breeding"
 weight: 9
+tags:
+    - mid-term-2 
 categories:
-  - science
-  - botany
-summary: "Source-backed Chapter 9 content from the Tamil Nadu Class 12 Botany textbook."
+  - plant-breeding
+summary: "Covers plant domestication and the origin of agriculture, organic agriculture and biofertilizers, conventional plant breeding methods (introduction, selection, hybridization, heterosis, mutation and polyploid breeding), the Green Revolution, modern New Breeding Techniques, and seed protection and storage."
+references:
+  videos:
+    - custom:
+        title: "Green manuring"
+        desc: "Organic Agriculture"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3ea-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Objectives And Steps Of Plant Breeding"
+        desc: "Plant Breeding"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0e8c1400-77f8-11ee-b096-bb5601f65b3a.mp4"
+    - custom:
+        title: "Plant Selection"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/38650100-7ee8-11ee-85a5-ebbbe3609a19.mp4"
+    - custom:
+        title: "Heterosis"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/226f58f1-81ff-406b-970f-00a0b6e2fe9e.mp4"
+    - custom:
+        title: "Mutation breeding"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3fc-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Mutation breeding - Part 1"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4aea7a02-a450-4548-ae59-0490b689017c.mp4"
+    - custom:
+        title: "Polyploid breeding"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3ed-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Polyploid breeding- Part 1"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa80b333-1e51-46e4-bad4-3f61739be27d.mp4"
+    - custom:
+        title: "Polyploid breeding- Part 2"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/73361bf6-b02a-4950-9372-bf69356660e2.mp4"
+    - custom:
+        title: "Green revolution"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1bb1c3b1-4297-4e7a-8b85-9e89a308130c.mp4"
+    - custom:
+        title: "Plant breeding for developing resistance to diseases"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc452cc5-8001-4d5d-8f77-08db583c80d7.mp4"
+    - custom:
+        title: "Plant breeding for developing resistance to insect Pests"
+        desc: "Conventional Plant Breeding Methods"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/686245c6-3bde-4c34-bf5e-390a54f76785.mp4"
+    - custom:
+        title: "Modern Plant Breeding"
+        desc: "Modern Plant Breeding"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1660c251-054b-4165-8f93-d4d283c9fbb9.mp4"
+    - custom:
+        title: "Traditional methods of Seed Protection"
+        desc: "Seed Protection"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/904730ed-c253-4729-87ad-8afc396429ab.mp4"
+    - youtube: 5ryUVuISxzg
+    - youtube: fHS-OY9XDZc
+    - youtube: IYci5cyjVLA
+    - youtube: uVWsDUWRgT4
+  links:
+    - "[Virtual Genetics Lab: Tomato Plants & Selective Breeding - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:3727607c:lx_simulation:1)"
+    - "[Garden Gene Genius (Plant Breeding Game) - ASU Ask A Biologist](https://askabiologist.asu.edu/games-and-simulations/genetics-game)"
+    - "[Population Genetics & Allele Selection Simulation - Biology Simulations](https://www.biologysimulations.com/population-genetics)"
+    - "[Natural Selection & Trait Inheritance Simulation - Biology Simulations](https://www.biologysimulations.com/natural-selection)"
+  books:
+    - b1:
+        title: "Crop Improvement — Chapter 1.1: Basic Principles of Plant Breeding"
+        authors:
+          - "Walter P. Suza"
+          - "Kendall R. Lamkey"
+        publisher: "Iowa State University Digital Press / Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Agriculture_and_Horticulture/Crop_Improvement_(Suza_and_Lamkey)/01%3A_Chapters/1.01%3A_Basic_Principles_of_Plant_Breeding"
+    - b2:
+        title: "The Science of Plants — Chapter 14: Variation and Plant Breeding"
+        authors:
+          - "Tom Michaels"
+          - "Matt Clark"
+          - "Emily Hoover"
+          - "Laura Irish"
+          - "Alan Smith"
+          - "Emily Tepe"
+        publisher: "Biology LibreTexts"
+        url: "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/14%3A_Variation_and_Plant_Breeding"
 ---
 
 # Chapter 9: Plant Breeding

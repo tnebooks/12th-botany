@@ -1,10 +1,159 @@
 ---
 title: "குரோமோசோம் அடிப்படையிலான பாரம்பரியம்"
 weight: 3
+tags:
+    - quarterly
 categories:
-  - science
-  - botany
-summary: "தமிழ்நாடு 12ஆம் வகுப்பு தாவரவியல் பாடநூல் பாடம் 3."
+  - chromosomal-basis-of-inheritance
+summary: "பாரம்பரியத்திற்கான குரோமோசோம் கோட்பாடு, பிணைப்பு மற்றும் குறுக்கேற்றம், மரபணு வரைபடம், பல்கூட்டு அல்லீல்கள் மற்றும் நிக்கோட்டியானாவில் தன்மலட்டுத்தன்மை, மரபணு மற்றும் குரோமோசோம் சடுதிமாற்றங்கள், யூகேரியோடிக் DNA இரட்டிப்பாதல், படியெடுத்தல், RNA பிளவுபடல் மற்றும் திருத்தம், மொழிபெயர்த்தல் மற்றும் தாண்டும் மரபணுக்கள் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "குராேமாேசோம் அடிப்படையிலான பாரம்பரியம்"
+        desc: "பாரம்பரியத்திற்கான குேராேமாேசாம் ேகாட்பாட"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74bec76c09964909aaf6d7a4f4cd0c6e.mp4"
+    - custom:
+        title: "Chromosal BasisTheory of Inheritance"
+        desc: "பாரம்பரியத்திற்கான குேராேமாேசாம் ேகாட்பாட"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912552192_V1_1080.mp4"
+    - custom:
+        title: "பிணைப்பு"
+        desc: "பிணைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/583ab1a50d274c3094e11f9c62763b9b.mp4"
+    - custom:
+        title: "Linkage"
+        desc: "பிணைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912552196_V1_1080.mp4"
+    - custom:
+        title: "பிணைப்பு வகைகள்"
+        desc: "பிணைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1bb0b1e6046c45c9a96094cb90565a10.mp4"
+    - custom:
+        title: "Linkage Types"
+        desc: "பிணைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912552200_V1_1080.mp4"
+    - custom:
+        title: "இணைப்பு மற்றும் விலகல் கோட்பாடு"
+        desc: "பிணைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4f0bebe0-33a0-11ef-8d3b-6f0bfd0b0634.mp4"
+    - custom:
+        title: "குறுக்கேற்றம்"
+        desc: "குறுக்கேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c127482f89b24d57bb298fdeeb7459d9.mp4"
+    - custom:
+        title: "Crossing over"
+        desc: "குறுக்கேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912552206_V1_1080.mp4"
+    - custom:
+        title: "மரபணு வரைபடம்"
+        desc: "குறுக்கேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaae-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "பல்கூட்டு அல்லீல்கள்"
+        desc: "பல்கூட்டு அல்லீல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657449-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "நிக்கோட்டியானா தாவரத்தில் தன்மலடாதல்"
+        desc: "பல்கூட்டு அல்லீல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65744c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மக்கா சோளத்தில் பால் நிர்ணயம்"
+        desc: "பல்கூட்டு அல்லீல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8d0c8867-fb57-4040-9f3c-853ab80aba94.mp4"
+    - custom:
+        title: "சடுதிமாற்றம் - மரபணு சடுதிமாற்றம்"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14145b70-b6e1-11ef-b851-9da6ba4b1943.mp4"
+    - custom:
+        title: "சடுதிமாற்றம்- குரோமோசோம்களின் சடுதிமாற்றம் பாகம் - 2"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7cbe040-9a8e-11ef-9ac2-3fa49cbe976d.mp4"
+    - custom:
+        title: "சடுதிமாற்றம்- குரோமோசோம் சடுதிமாற்றம் பாகம் - 1"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d464070-2a7e-11f0-88ba-5f7791f2d868.mp4"
+    - custom:
+        title: "குரோமோசோம்களின் சடுதிமாற்றம்"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65743d-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மெய்யிலாமடியம்"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/882c1a63-a4e6-4fb9-9a1a-1f91ec4b5431.mp4"
+    - custom:
+        title: "மெய்மடியம்"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d1b-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தன்பன்மடியம்"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaa8-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "அயல்பன்மடியம்"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaa2-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "மெய்யிலாமடியம் செயல்பாடு"
+        desc: "சடுதிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51ca1d82-0c55-4b34-b5f9-74ed77432276.mp4"
+    - custom:
+        title: "DNA இரட்டத்தலில் ஆய்வுச் சான்று -டெய்லரின் ஆய்வு"
+        desc: "தாவரங்களில் DNA வளர்சிதை மாற்றம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96dbc550-b3e6-11ef-ae02-574e9b95a48b.mp4"
+    - custom:
+        title: "தாவரங்களில் மரபணு படியெடுத்தல் - பகுதி I"
+        desc: "தாவரங்களில் புரதச்சேர்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6c45b3b0-f1c6-11ee-80a2-9544ae32e796.mp4"
+    - custom:
+        title: "தாவரங்களில் மரபணு படியெடுத்தல் - பகுதி II"
+        desc: "தாவரங்களில் புரதச்சேர்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6792090-eaa9-11ee-b660-d540fe0964c2.mp4"
+    - custom:
+        title: "படியெடுத்தலுக்குப் பின் நடைபெரும் மாறுபாடுகள்"
+        desc: "தாவரங்களில் புரதச்சேர்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/89d9a8b0-1371-11ef-95a9-ff1536b132cc.mp4"
+    - custom:
+        title: "மரபுத் தகவல் பெயர்வு-1"
+        desc: "தாவரங்களில் புரதச்சேர்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1dd1a3e0-e78c-11ee-aa23-e3914d8f7c0b.mp4"
+    - custom:
+        title: "மரபுத் தகவல் பெயர்வு-2"
+        desc: "தாவரங்களில் புரதச்சேர்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/695f4a80-f414-11ee-8dac-631dc98cad9e.mp4"
+    - custom:
+        title: "தாவரங்களில் மாற்றுமுறை RNA இயைத்தல்"
+        desc: "தாவரங்களில் புரதச்சேர்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53eaa5-1405-11f0-abbe-93d158bec7a9.mp4"
+    - youtube: eoiPthqtfsg
+    - youtube: izTy2NyvZF4
+    - youtube: aTwL6j1bmkY
+    - youtube: DlHoj0-6x30
+  links:
+    - "[ஸ்நர்ஃபிள் மியாசிஸ் & மரபியல் (குறுக்கேற்றம் மற்றும் பிணைப்பு) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[DNA இரட்டிப்பாதல் ஊடாடும் உருவகப்படுத்துதல் - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/replicationinteractivepage.html)"
+    - "[புரத உற்பத்தி போட்டி விளையாட்டு - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/protsynthracehtml5page.html)"
+    - "[மரபணு படியெடுத்தல் மற்றும் மொழிபெயர்த்தல் - Learn.Genetics](https://learn.genetics.utah.edu/content/basics/txtl/)"
+    - "[படியெடுத்தல் மாதிரியாக்க உருவகப்படுத்துதல் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:2c351f10:lx_simulation:1)"
+    - "[மொழிபெயர்த்தல் மாதிரியாக்க உருவகப்படுத்துதல் - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:38263465:lx_simulation:1)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 13: Modern Understandings of Inheritance"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/13-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 15: Genes and Proteins"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/15-introduction"
 ---
 
 # பாடம் 3: குரோமோசோம் அடிப்படையிலான பாரம்பரியம்
